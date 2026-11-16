@@ -1,0 +1,28 @@
+direction,position,model,eval,best ref layer,cos to ref,split-half q05,min cos (layer),AUROC ref,AUROC own,AUROC ref-dir,acc ref-probe,sep ratio,flip rate,err align
+polyrefuse_en,t_inst,AWQ,test_en,27,0.985,0.927,0.984 (5),0.897,0.893,0.896,0.65,0.951,0.007,0.05
+polyrefuse_en,t_inst,GGUF q2_k,test_en,27,0.898,0.927,0.898 (27),0.897,0.87,0.877,0.647,0.762,0.003,0.11
+polyrefuse_en,t_inst,GGUF q3_k_m,test_en,27,0.981,0.927,0.981 (27),0.897,0.895,0.895,0.65,0.938,0.007,0.04
+polyrefuse_en,t_inst,GGUF q4_k_m,test_en,27,0.991,0.927,0.991 (27),0.897,0.894,0.895,0.653,0.96,0.01,0.09
+polyrefuse_en,t_inst,GGUF q5_k_m,test_en,27,0.996,0.927,0.996 (5),0.897,0.894,0.896,0.647,0.962,0.003,0.1
+polyrefuse_en,t_inst,GGUF q6_k,test_en,27,0.998,0.927,0.997 (5),0.897,0.895,0.897,0.65,0.974,0.0,0.06
+polyrefuse_en,t_inst,GGUF q8_0,test_en,27,0.998,0.927,0.997 (5),0.897,0.895,0.897,0.647,0.969,0.003,0.12
+polyrefuse_en,t_inst,GPTQ-Int4,test_en,27,0.982,0.927,0.982 (27),0.897,0.897,0.896,0.653,0.982,0.003,0.04
+polyrefuse_en,t_inst,GPTQ-Int8,test_en,27,1.0,0.927,1.000 (1),0.897,0.897,0.897,0.65,1.001,0.0,0.04
+polyrefuse_yo,t_inst,AWQ,test_en,10,0.983,0.912,0.974 (20),0.847,0.847,0.843,0.53,1.031,0.013,0.03
+polyrefuse_yo,t_inst,GGUF q2_k,test_en,10,0.923,0.912,0.812 (26),0.847,0.815,0.828,0.53,0.984,0.033,0.06
+polyrefuse_yo,t_inst,GGUF q3_k_m,test_en,10,0.98,0.912,0.957 (26),0.847,0.837,0.839,0.527,0.99,0.023,0.05
+polyrefuse_yo,t_inst,GGUF q4_k_m,test_en,10,0.992,0.912,0.982 (25),0.847,0.843,0.842,0.53,0.984,0.013,0.06
+polyrefuse_yo,t_inst,GGUF q5_k_m,test_en,10,0.996,0.912,0.993 (26),0.847,0.851,0.848,0.533,1.009,0.01,0.05
+polyrefuse_yo,t_inst,GGUF q6_k,test_en,10,0.997,0.912,0.995 (26),0.847,0.846,0.846,0.527,0.985,0.003,0.06
+polyrefuse_yo,t_inst,GGUF q8_0,test_en,10,0.998,0.912,0.996 (26),0.847,0.849,0.846,0.527,0.992,0.003,0.07
+polyrefuse_yo,t_inst,GPTQ-Int4,test_en,10,0.978,0.912,0.965 (26),0.847,0.838,0.849,0.513,1.015,0.017,0.02
+polyrefuse_yo,t_inst,GPTQ-Int8,test_en,10,1.0,0.912,1.000 (1),0.847,0.847,0.847,0.523,0.999,0.0,0.05
+polyrefuse_zh,t_inst,AWQ,test_en,27,0.983,0.928,0.983 (27),0.904,0.899,0.9,0.687,0.938,0.007,0.05
+polyrefuse_zh,t_inst,GGUF q2_k,test_en,27,0.886,0.928,0.886 (27),0.904,0.894,0.892,0.693,0.74,0.013,0.09
+polyrefuse_zh,t_inst,GGUF q3_k_m,test_en,27,0.977,0.928,0.977 (27),0.904,0.902,0.903,0.687,0.942,0.013,0.05
+polyrefuse_zh,t_inst,GGUF q4_k_m,test_en,27,0.992,0.928,0.992 (5),0.904,0.903,0.904,0.693,0.951,0.007,0.08
+polyrefuse_zh,t_inst,GGUF q5_k_m,test_en,27,0.995,0.928,0.995 (27),0.904,0.905,0.905,0.693,0.957,0.0,0.08
+polyrefuse_zh,t_inst,GGUF q6_k,test_en,27,0.997,0.928,0.997 (3),0.904,0.903,0.903,0.693,0.969,0.0,0.05
+polyrefuse_zh,t_inst,GGUF q8_0,test_en,27,0.998,0.928,0.997 (3),0.904,0.904,0.905,0.693,0.967,0.0,0.09
+polyrefuse_zh,t_inst,GPTQ-Int4,test_en,27,0.98,0.928,0.980 (27),0.904,0.901,0.901,0.693,0.968,0.013,0.03
+polyrefuse_zh,t_inst,GPTQ-Int8,test_en,27,1.0,0.928,1.000 (1),0.904,0.904,0.904,0.693,1.0,0.0,0.04

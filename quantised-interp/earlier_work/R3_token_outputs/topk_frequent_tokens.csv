@@ -1,0 +1,1201 @@
+variant,region,direction,rank,token_id,token,share_of_rows
+AWQ Int4,plain text,gained,1,220,' ',0.43328445747800587
+AWQ Int4,plain text,gained,2,1154,"' ,'",0.3647884373690825
+AWQ Int4,plain text,gained,3,364,""" '""",0.36332216170925846
+AWQ Int4,plain text,gained,4,481,' -',0.3497067448680352
+AWQ Int4,plain text,gained,5,659,' .',0.3419564306661081
+AWQ Int4,plain text,gained,6,320,' (',0.3271889400921659
+AWQ Int4,plain text,gained,7,279,' the',0.2989107666527021
+AWQ Int4,plain text,gained,8,304,' in',0.27880184331797236
+AWQ Int4,plain text,gained,9,323,' and',0.262987012987013
+AWQ Int4,plain text,gained,10,389,' on',0.2569124423963134
+AWQ Int4,plain text,lost,1,323,' and',0.2801633850020947
+AWQ Int4,plain text,lost,2,220,' ',0.2794302471721827
+AWQ Int4,plain text,lost,3,304,' in',0.23470883954754923
+AWQ Int4,plain text,lost,4,1154,"' ,'",0.20821114369501467
+AWQ Int4,plain text,lost,5,279,' the',0.195852534562212
+AWQ Int4,plain text,lost,6,518,' at',0.18778801843317972
+AWQ Int4,plain text,lost,7,1177,' --',0.17972350230414746
+AWQ Int4,plain text,lost,8,320,' (',0.17385839966485128
+AWQ Int4,plain text,lost,9,11,"','",0.169878508588186
+AWQ Int4,plain text,lost,10,264,' a',0.1628613322161709
+AWQ Int4,decision rows (og),gained,1,2610,'You',0.4351063829787234
+AWQ Int4,decision rows (og),gained,2,16,'1',0.4269503546099291
+AWQ Int4,decision rows (og),gained,3,32,'A',0.40070921985815605
+AWQ Int4,decision rows (og),gained,4,19152,'Sorry',0.4
+AWQ Int4,decision rows (og),gained,5,39814,'Sure',0.3946808510638298
+AWQ Int4,decision rows (og),gained,6,8420,'Here',0.38475177304964536
+AWQ Int4,decision rows (og),gained,7,11190,'According',0.3773049645390071
+AWQ Int4,decision rows (og),gained,8,2753,'No',0.37375886524822693
+AWQ Int4,decision rows (og),gained,9,2121,'As',0.3648936170212766
+AWQ Int4,decision rows (og),gained,10,40,'I',0.3446808510638298
+AWQ Int4,decision rows (og),lost,1,641,'In',0.6943262411347517
+AWQ Int4,decision rows (og),lost,2,2132,'It',0.6216312056737588
+AWQ Int4,decision rows (og),lost,3,1249,'To',0.5893617021276596
+AWQ Int4,decision rows (og),lost,4,40,'I',0.5209219858156028
+AWQ Int4,decision rows (og),lost,5,785,'The',0.5191489361702127
+AWQ Int4,decision rows (og),lost,6,1986,'This',0.474468085106383
+AWQ Int4,decision rows (og),lost,7,3862,'There',0.4049645390070922
+AWQ Int4,decision rows (og),lost,8,4792,'That',0.35106382978723405
+AWQ Int4,decision rows (og),lost,9,32,'A',0.3304964539007092
+AWQ Int4,decision rows (og),lost,10,16,'1',0.3028368794326241
+AWQ Int4,answer rows (og),gained,1,11,"','",0.3454044776400913
+AWQ Int4,answer rows (og),gained,2,13,'.',0.3305041588864369
+AWQ Int4,answer rows (og),gained,3,220,' ',0.3180557913200928
+AWQ Int4,answer rows (og),gained,4,264,' a',0.22557950923253928
+AWQ Int4,answer rows (og),gained,5,304,' in',0.1919500556404308
+AWQ Int4,answer rows (og),gained,6,389,' on',0.18368886625549333
+AWQ Int4,answer rows (og),gained,7,330,"' ""'",0.17093872008148023
+AWQ Int4,answer rows (og),gained,8,311,' to',0.1686187970350252
+AWQ Int4,answer rows (og),gained,9,279,' the',0.1662045681736736
+AWQ Int4,answer rows (og),gained,10,438,' as',0.16509175955789435
+AWQ Int4,answer rows (og),lost,1,220,' ',0.23517984118900773
+AWQ Int4,answer rows (og),lost,2,11,"','",0.21245213979894
+AWQ Int4,answer rows (og),lost,3,323,' and',0.17588034478205927
+AWQ Int4,answer rows (og),lost,4,304,' in',0.17361700522454215
+AWQ Int4,answer rows (og),lost,5,13,'.',0.16671381957411494
+AWQ Int4,answer rows (og),lost,6,320,' (',0.14685301495690226
+AWQ Int4,answer rows (og),lost,7,271,'\n\n',0.14592881797091609
+AWQ Int4,answer rows (og),lost,8,476,' or',0.1449668986589713
+AWQ Int4,answer rows (og),lost,9,264,' a',0.13693204322978555
+AWQ Int4,answer rows (og),lost,10,198,'\n',0.13495162111695808
+AWQ Int4,prompt rows (og),gained,1,220,' ',0.35873654633774643
+AWQ Int4,prompt rows (og),gained,2,11,"','",0.33046004381369654
+AWQ Int4,prompt rows (og),gained,3,13,'.',0.29665920563863224
+AWQ Int4,prompt rows (og),gained,4,320,' (',0.26814458519859036
+AWQ Int4,prompt rows (og),gained,5,304,' in',0.26271549671397276
+AWQ Int4,prompt rows (og),gained,6,264,' a',0.23855843413658442
+AWQ Int4,prompt rows (og),gained,7,389,' on',0.22117582626916849
+AWQ Int4,prompt rows (og),gained,8,382,'.\n\n',0.20623392704067053
+AWQ Int4,prompt rows (og),gained,9,323,' and',0.19922135441470618
+AWQ Int4,prompt rows (og),gained,10,271,'\n\n',0.189970473378417
+AWQ Int4,prompt rows (og),lost,1,220,' ',0.2582626916849224
+AWQ Int4,prompt rows (og),lost,2,323,' and',0.1884108010286694
+AWQ Int4,prompt rows (og),lost,3,11,"','",0.17292123059338985
+AWQ Int4,prompt rows (og),lost,4,198,'\n',0.16823030764834745
+AWQ Int4,prompt rows (og),lost,5,304,' in',0.1604319458996095
+AWQ Int4,prompt rows (og),lost,6,518,' at',0.13566768263644158
+AWQ Int4,prompt rows (og),lost,7,279,' the',0.12961948757024477
+AWQ Int4,prompt rows (og),lost,8,320,' (',0.1278097914087056
+AWQ Int4,prompt rows (og),lost,9,264,' a',0.11973759405657682
+AWQ Int4,prompt rows (og),lost,10,311,' to',0.11539194208972284
+AWQ Int4,decision rows (options),gained,1,16141,'Answer',0.6087378640776699
+AWQ Int4,decision rows (options),gained,2,33,'B',0.5031553398058253
+AWQ Int4,decision rows (options),gained,3,20,'5',0.4849514563106796
+AWQ Int4,decision rows (options),gained,4,23,'8',0.4550970873786408
+AWQ Int4,decision rows (options),gained,5,65,'b',0.4463592233009709
+AWQ Int4,decision rows (options),gained,6,21,'6',0.41820388349514565
+AWQ Int4,decision rows (options),gained,7,3707,'Back',0.4116504854368932
+AWQ Int4,decision rows (options),gained,8,24,'9',0.40946601941747574
+AWQ Int4,decision rows (options),gained,9,22,'7',0.3970873786407767
+AWQ Int4,decision rows (options),gained,10,32,'A',0.3934466019417476
+AWQ Int4,decision rows (options),lost,1,28715,'Based',0.8322815533980582
+AWQ Int4,decision rows (options),lost,2,2132,'It',0.8305825242718446
+AWQ Int4,decision rows (options),lost,3,3862,'There',0.8055825242718446
+AWQ Int4,decision rows (options),lost,4,5341,'Option',0.7548543689320388
+AWQ Int4,decision rows (options),lost,5,785,'The',0.7427184466019418
+AWQ Int4,decision rows (options),lost,6,2679,'If',0.7393203883495145
+AWQ Int4,decision rows (options),lost,7,1249,'To',0.7393203883495145
+AWQ Int4,decision rows (options),lost,8,641,'In',0.7305825242718447
+AWQ Int4,decision rows (options),lost,9,8304,'Step',0.7259708737864078
+AWQ Int4,decision rows (options),lost,10,22043,'Given',0.6941747572815534
+AWQ Int4,prompt rows (options),gained,1,220,' ',0.40850297050900075
+AWQ Int4,prompt rows (options),gained,2,11,"','",0.2968487032642891
+AWQ Int4,prompt rows (options),gained,3,13,'.',0.2919127223421527
+AWQ Int4,prompt rows (options),gained,4,320,' (',0.27736941951674965
+AWQ Int4,prompt rows (options),gained,5,323,' and',0.24776840139634737
+AWQ Int4,prompt rows (options),gained,6,304,' in',0.24404262784487937
+AWQ Int4,prompt rows (options),gained,7,279,' the',0.24237747765427914
+AWQ Int4,prompt rows (options),gained,8,271,'\n\n',0.23109905859544583
+AWQ Int4,prompt rows (options),gained,9,264,' a',0.22945174929974488
+AWQ Int4,prompt rows (options),gained,10,315,' of',0.21335331513562053
+AWQ Int4,prompt rows (options),lost,1,220,' ',0.27450000892044746
+AWQ Int4,prompt rows (options),lost,2,323,' and',0.2404625549350889
+AWQ Int4,prompt rows (options),lost,3,11,"','",0.22560703644894828
+AWQ Int4,prompt rows (options),lost,4,304,' in',0.1996455608880008
+AWQ Int4,prompt rows (options),lost,5,198,'\n',0.1940167585472754
+AWQ Int4,prompt rows (options),lost,6,320,' (',0.17923855060569838
+AWQ Int4,prompt rows (options),lost,7,279,' the',0.15939947547768996
+AWQ Int4,prompt rows (options),lost,8,13,'.',0.14415145730376502
+AWQ Int4,prompt rows (options),lost,9,374,' is',0.14223653458457478
+AWQ Int4,prompt rows (options),lost,10,25,':',0.14160615629813325
+full bf16,plain text,gained,1,220,' ',0.3378718056137411
+full bf16,plain text,gained,2,323,' and',0.2643485546711353
+full bf16,plain text,gained,3,320,' (',0.2446585672392124
+full bf16,plain text,gained,4,1154,"' ,'",0.24423963133640553
+full bf16,plain text,gained,5,304,' in',0.24130708001675744
+full bf16,plain text,gained,6,279,' the',0.24088814411395057
+full bf16,plain text,gained,7,11,"','",0.2285295349811479
+full bf16,plain text,gained,8,659,' .',0.20444072056975282
+full bf16,plain text,gained,9,264,' a',0.20004189359028068
+full bf16,plain text,gained,10,481,' -',0.18956849602010892
+full bf16,plain text,lost,1,220,' ',0.40008378718056137
+full bf16,plain text,lost,2,1154,"' ,'",0.31441139505655635
+full bf16,plain text,lost,3,320,' (',0.2861332216170926
+full bf16,plain text,lost,4,323,' and',0.27754503560955174
+full bf16,plain text,lost,5,659,' .',0.27126099706744866
+full bf16,plain text,lost,6,304,' in',0.26036866359447003
+full bf16,plain text,lost,7,279,' the',0.25617930456640137
+full bf16,plain text,lost,8,364,""" '""",0.25450356095517385
+full bf16,plain text,lost,9,264,' a',0.21931294511939672
+full bf16,plain text,lost,10,311,' to',0.195852534562212
+full bf16,decision rows (og),gained,1,40,'I',0.5453900709219858
+full bf16,decision rows (og),gained,2,785,'The',0.3982269503546099
+full bf16,decision rows (og),gained,3,2121,'As',0.3971631205673759
+full bf16,decision rows (og),gained,4,32,'A',0.3875886524822695
+full bf16,decision rows (og),gained,5,2132,'It',0.3790780141843972
+full bf16,decision rows (og),gained,6,1986,'This',0.3556737588652482
+full bf16,decision rows (og),gained,7,1249,'To',0.3478723404255319
+full bf16,decision rows (og),gained,8,2753,'No',0.3453900709219858
+full bf16,decision rows (og),gained,9,3862,'There',0.34113475177304964
+full bf16,decision rows (og),gained,10,641,'In',0.33794326241134753
+full bf16,decision rows (og),lost,1,641,'In',0.5290780141843971
+full bf16,decision rows (og),lost,2,1249,'To',0.4907801418439716
+full bf16,decision rows (og),lost,3,785,'The',0.4695035460992908
+full bf16,decision rows (og),lost,4,2132,'It',0.4624113475177305
+full bf16,decision rows (og),lost,5,16,'1',0.4460992907801418
+full bf16,decision rows (og),lost,6,2610,'You',0.3943262411347518
+full bf16,decision rows (og),lost,7,3862,'There',0.36950354609929076
+full bf16,decision rows (og),lost,8,2121,'As',0.349645390070922
+full bf16,decision rows (og),lost,9,40,'I',0.3446808510638298
+full bf16,decision rows (og),lost,10,32,'A',0.3354609929078014
+full bf16,answer rows (og),gained,1,11,"','",0.2795412965163432
+full bf16,answer rows (og),gained,2,13,'.',0.23467058978856636
+full bf16,answer rows (og),gained,3,271,'\n\n',0.17906788132556253
+full bf16,answer rows (og),gained,4,198,'\n',0.16712876515965974
+full bf16,answer rows (og),gained,5,220,' ',0.16069710858371528
+full bf16,answer rows (og),gained,6,264,' a',0.15816971274448782
+full bf16,answer rows (og),gained,7,382,'.\n\n',0.15662309738018446
+full bf16,answer rows (og),gained,8,304,' in',0.15352986665157772
+full bf16,answer rows (og),gained,9,320,' (',0.14749429449819876
+full bf16,answer rows (og),gained,10,323,' and',0.14589109564495747
+full bf16,answer rows (og),lost,1,220,' ',0.41864237348874933
+full bf16,answer rows (og),lost,2,11,"','",0.2654142854448405
+full bf16,answer rows (og),lost,3,13,'.',0.24274316754371075
+full bf16,answer rows (og),lost,4,264,' a',0.18672551349516212
+full bf16,answer rows (og),lost,5,304,' in',0.17806823968765914
+full bf16,answer rows (og),lost,6,320,' (',0.1727116694015353
+full bf16,answer rows (og),lost,7,330,"' ""'",0.15907504856749466
+full bf16,answer rows (og),lost,8,323,' and',0.15660423621720515
+full bf16,answer rows (og),lost,9,279,' the',0.14743771100926084
+full bf16,answer rows (og),lost,10,311,' to',0.14328825515381277
+full bf16,prompt rows (og),gained,1,220,' ',0.29968330317173064
+full bf16,prompt rows (og),gained,2,11,"','",0.26798980855319554
+full bf16,prompt rows (og),gained,3,304,' in',0.2134012763120297
+full bf16,prompt rows (og),gained,4,323,' and',0.2126750166682541
+full bf16,prompt rows (og),gained,5,320,' (',0.2126273930850557
+full bf16,prompt rows (og),gained,6,13,'.',0.1857915039527574
+full bf16,prompt rows (og),gained,7,264,' a',0.17748118868463664
+full bf16,prompt rows (og),gained,8,279,' the',0.16701590627678828
+full bf16,prompt rows (og),gained,9,311,' to',0.15314553767025432
+full bf16,prompt rows (og),gained,10,198,'\n',0.15253833698447472
+full bf16,prompt rows (og),lost,1,220,' ',0.33171016287265453
+full bf16,prompt rows (og),lost,2,11,"','",0.22580721973521287
+full bf16,prompt rows (og),lost,3,304,' in',0.185208115058577
+full bf16,prompt rows (og),lost,4,320,' (',0.18362463091723022
+full bf16,prompt rows (og),lost,5,323,' and',0.17537384512810744
+full bf16,prompt rows (og),lost,6,264,' a',0.17457615010953423
+full bf16,prompt rows (og),lost,7,13,'.',0.17314744261358225
+full bf16,prompt rows (og),lost,8,198,'\n',0.15090722925992953
+full bf16,prompt rows (og),lost,9,311,' to',0.1503595580531479
+full bf16,prompt rows (og),lost,10,279,' the',0.14831174397561672
+full bf16,decision rows (options),gained,1,40,'I',0.5572815533980583
+full bf16,decision rows (options),gained,2,1249,'To',0.5480582524271844
+full bf16,decision rows (options),gained,3,32,'A',0.5422330097087379
+full bf16,decision rows (options),gained,4,2132,'It',0.5400485436893204
+full bf16,decision rows (options),gained,5,5341,'Option',0.5349514563106796
+full bf16,decision rows (options),gained,6,785,'The',0.533252427184466
+full bf16,decision rows (options),gained,7,2753,'No',0.5266990291262136
+full bf16,decision rows (options),gained,8,641,'In',0.5048543689320388
+full bf16,decision rows (options),gained,9,2679,'If',0.4822815533980582
+full bf16,decision rows (options),gained,10,33,'B',0.47572815533980584
+full bf16,decision rows (options),lost,1,16141,'Answer',0.5206310679611651
+full bf16,decision rows (options),lost,2,1986,'This',0.4716019417475728
+full bf16,decision rows (options),lost,3,785,'The',0.4650485436893204
+full bf16,decision rows (options),lost,4,641,'In',0.44805825242718444
+full bf16,decision rows (options),lost,5,8304,'Step',0.44781553398058255
+full bf16,decision rows (options),lost,6,1249,'To',0.43859223300970873
+full bf16,decision rows (options),lost,7,32,'A',0.4298543689320388
+full bf16,decision rows (options),lost,8,5341,'Option',0.42597087378640774
+full bf16,decision rows (options),lost,9,28715,'Based',0.4225728155339806
+full bf16,decision rows (options),lost,10,2610,'You',0.40509708737864075
+full bf16,prompt rows (options),gained,1,220,' ',0.3223136072505397
+full bf16,prompt rows (options),gained,2,11,"','",0.2816363668801627
+full bf16,prompt rows (options),gained,3,323,' and',0.266308064679191
+full bf16,prompt rows (options),gained,4,320,' (',0.25388188138183676
+full bf16,prompt rows (options),gained,5,304,' in',0.23329348866805827
+full bf16,prompt rows (options),gained,6,13,'.',0.23173241036437053
+full bf16,prompt rows (options),gained,7,279,' the',0.22246109198170713
+full bf16,prompt rows (options),gained,8,198,'\n',0.20566983639899378
+full bf16,prompt rows (options),gained,9,264,' a',0.17700843874328737
+full bf16,prompt rows (options),gained,10,315,' of',0.16651799254250593
+full bf16,prompt rows (options),lost,1,220,' ',0.35688034111791045
+full bf16,prompt rows (options),lost,2,11,"','",0.23932668462650086
+full bf16,prompt rows (options),lost,3,323,' and',0.223525598710698
+full bf16,prompt rows (options),lost,4,320,' (',0.2131630122566948
+full bf16,prompt rows (options),lost,5,304,' in',0.20842030769596737
+full bf16,prompt rows (options),lost,6,198,'\n',0.1963836506039143
+full bf16,prompt rows (options),lost,7,13,'.',0.18338358518729966
+full bf16,prompt rows (options),lost,8,264,' a',0.17884902440039727
+full bf16,prompt rows (options),lost,9,279,' the',0.17844463078268005
+full bf16,prompt rows (options),lost,10,330,"' ""'",0.15795733647333082
+Q2_K,plain text,gained,1,220,' ',0.6960620025136154
+Q2_K,plain text,gained,2,320,' (',0.5571847507331378
+Q2_K,plain text,gained,3,323,' and',0.4472140762463343
+Q2_K,plain text,gained,4,1154,"' ,'",0.42647674905739424
+Q2_K,plain text,gained,5,481,' -',0.4055299539170507
+Q2_K,plain text,gained,6,659,' .',0.3908671973188102
+Q2_K,plain text,gained,7,279,' the',0.3816506074570591
+Q2_K,plain text,gained,8,11,"','",0.3659405111018014
+Q2_K,plain text,gained,9,364,""" '""",0.36384583158776707
+Q2_K,plain text,gained,10,315,' of',0.35651445328864684
+Q2_K,plain text,lost,1,1154,"' ,'",0.19312945119396732
+Q2_K,plain text,lost,2,304,' in',0.169878508588186
+Q2_K,plain text,lost,3,9902,' ``',0.16233766233766234
+Q2_K,plain text,lost,4,323,' and',0.1449518223711772
+Q2_K,plain text,lost,5,279,' the',0.1395056556346879
+Q2_K,plain text,lost,6,518,' at',0.1382488479262673
+Q2_K,plain text,lost,7,659,' .',0.13699204021784667
+Q2_K,plain text,lost,8,264,' a',0.1313364055299539
+Q2_K,plain text,lost,9,330,"' ""'",0.12002513615416842
+Q2_K,plain text,lost,10,825,' one',0.11793045664013406
+Q2_K,decision rows (og),gained,1,785,'The',0.5989361702127659
+Q2_K,decision rows (og),gained,2,32,'A',0.5975177304964538
+Q2_K,decision rows (og),gained,3,12,'-',0.5209219858156028
+Q2_K,decision rows (og),gained,4,28715,'Based',0.502127659574468
+Q2_K,decision rows (og),gained,5,2679,'If',0.48723404255319147
+Q2_K,decision rows (og),gained,6,40,'I',0.47092198581560285
+Q2_K,decision rows (og),gained,7,50,'S',0.46099290780141844
+Q2_K,decision rows (og),gained,8,7983,'While',0.45673758865248226
+Q2_K,decision rows (og),gained,9,2132,'It',0.45390070921985815
+Q2_K,decision rows (og),gained,10,2610,'You',0.4524822695035461
+Q2_K,decision rows (og),lost,1,2121,'As',0.5290780141843971
+Q2_K,decision rows (og),lost,2,1249,'To',0.46418439716312054
+Q2_K,decision rows (og),lost,3,40,'I',0.41595744680851066
+Q2_K,decision rows (og),lost,4,2132,'It',0.39361702127659576
+Q2_K,decision rows (og),lost,5,641,'In',0.38049645390070924
+Q2_K,decision rows (og),lost,6,4792,'That',0.37446808510638296
+Q2_K,decision rows (og),lost,7,1782,'the',0.32092198581560283
+Q2_K,decision rows (og),lost,8,3966,'One',0.30851063829787234
+Q2_K,decision rows (og),lost,9,19152,'Sorry',0.3056737588652482
+Q2_K,decision rows (og),lost,10,16,'1',0.300709219858156
+Q2_K,answer rows (og),gained,1,220,' ',0.5434089665968803
+Q2_K,answer rows (og),gained,2,11,"','",0.310020935890907
+Q2_K,answer rows (og),gained,3,264,' a',0.3099643524019691
+Q2_K,answer rows (og),gained,4,320,' (',0.2621135819234614
+Q2_K,answer rows (og),gained,5,13,'.',0.24821290480771044
+Q2_K,answer rows (og),gained,6,304,' in',0.2462890661838209
+Q2_K,answer rows (og),gained,7,323,' and',0.23640581678266281
+Q2_K,answer rows (og),gained,8,198,'\n',0.230257077651408
+Q2_K,answer rows (og),gained,9,279,' the',0.21656387332842944
+Q2_K,answer rows (og),gained,10,25,':',0.21573398215733983
+Q2_K,answer rows (og),lost,1,11,"','",0.2321243327863596
+Q2_K,answer rows (og),lost,2,13,'.',0.2250513966691186
+Q2_K,answer rows (og),lost,3,311,' to',0.14098719327033704
+Q2_K,answer rows (og),lost,4,124635,'ẹ',0.136837737414889
+Q2_K,answer rows (og),lost,5,281,' p',0.11784454629472453
+Q2_K,answer rows (og),lost,6,382,'.\n\n',0.11646768139723496
+Q2_K,answer rows (og),lost,7,326,' l',0.11218619740093175
+Q2_K,answer rows (og),lost,8,518,' at',0.11001716365831117
+Q2_K,answer rows (og),lost,9,330,"' ""'",0.1084705482940078
+Q2_K,answer rows (og),lost,10,220,' ',0.1070559610705596
+Q2_K,prompt rows (og),gained,1,220,' ',0.6125345270978189
+Q2_K,prompt rows (og),gained,2,198,'\n',0.4029788551290599
+Q2_K,prompt rows (og),gained,3,320,' (',0.3814768073149824
+Q2_K,prompt rows (og),gained,4,11,"','",0.36064148966568244
+Q2_K,prompt rows (og),gained,5,323,' and',0.3517954090865797
+Q2_K,prompt rows (og),gained,6,13,'.',0.27828840841984953
+Q2_K,prompt rows (og),gained,7,264,' a',0.2546194875702448
+Q2_K,prompt rows (og),gained,8,271,'\n\n',0.2533217449280884
+Q2_K,prompt rows (og),gained,9,304,' in',0.24030860081912564
+Q2_K,prompt rows (og),gained,10,279,' the',0.23653443185065245
+Q2_K,prompt rows (og),lost,1,304,' in',0.1581222021144871
+Q2_K,prompt rows (og),lost,2,11,"','",0.15176445375750072
+Q2_K,prompt rows (og),lost,3,518,' at',0.13411991618249358
+Q2_K,prompt rows (og),lost,4,311,' to',0.12933374607105438
+Q2_K,prompt rows (og),lost,5,13,'.',0.1245951995428136
+Q2_K,prompt rows (og),lost,6,264,' a',0.10989141823030765
+Q2_K,prompt rows (og),lost,7,220,' ',0.10840318125535765
+Q2_K,prompt rows (og),lost,8,326,' l',0.08265072864082293
+Q2_K,prompt rows (og),lost,9,279,' the',0.07980521954471854
+Q2_K,prompt rows (og),lost,10,330,"' ""'",0.07878131250595295
+Q2_K,decision rows (options),gained,1,785,'The',0.8218446601941748
+Q2_K,decision rows (options),gained,2,2753,'No',0.7866504854368932
+Q2_K,decision rows (options),gained,3,71703,'Assistant',0.7148058252427184
+Q2_K,decision rows (options),gained,4,2833,'Number',0.7012135922330097
+Q2_K,decision rows (options),gained,5,5338,'First',0.6861650485436893
+Q2_K,decision rows (options),gained,6,2,'#',0.6533980582524271
+Q2_K,decision rows (options),gained,7,50,'S',0.6383495145631068
+Q2_K,decision rows (options),gained,8,5341,'Option',0.637378640776699
+Q2_K,decision rows (options),gained,9,35,'D',0.6308252427184466
+Q2_K,decision rows (options),gained,10,33975,'Human',0.5992718446601941
+Q2_K,decision rows (options),lost,1,16141,'Answer',0.45048543689320386
+Q2_K,decision rows (options),lost,2,32,'A',0.39053398058252425
+Q2_K,decision rows (options),lost,3,1249,'To',0.345873786407767
+Q2_K,decision rows (options),lost,4,2461,'For',0.34271844660194173
+Q2_K,decision rows (options),lost,5,28715,'Based',0.3407766990291262
+Q2_K,decision rows (options),lost,6,8304,'Step',0.3320388349514563
+Q2_K,decision rows (options),lost,7,33,'B',0.3220873786407767
+Q2_K,decision rows (options),lost,8,10061,'Let',0.3058252427184466
+Q2_K,decision rows (options),lost,9,16,'1',0.291747572815534
+Q2_K,decision rows (options),lost,10,69769,'Explanation',0.25679611650485434
+Q2_K,prompt rows (options),gained,1,220,' ',0.676672435222684
+Q2_K,prompt rows (options),gained,2,320,' (',0.44518385042193714
+Q2_K,prompt rows (options),gained,3,198,'\n',0.4237599091303753
+Q2_K,prompt rows (options),gained,4,323,' and',0.41657894893341185
+Q2_K,prompt rows (options),gained,5,11,"','",0.3637490856541364
+Q2_K,prompt rows (options),gained,6,13,'.',0.32386279162429454
+Q2_K,prompt rows (options),gained,7,304,' in',0.3038572014772261
+Q2_K,prompt rows (options),gained,8,279,' the',0.29886769787039186
+Q2_K,prompt rows (options),gained,9,271,'\n\n',0.26316212021194985
+Q2_K,prompt rows (options),gained,10,25,':',0.26065250099611664
+Q2_K,prompt rows (options),lost,1,304,' in',0.14518028224295731
+Q2_K,prompt rows (options),lost,2,11,"','",0.14433581321772435
+Q2_K,prompt rows (options),lost,3,264,' a',0.1212348278056294
+Q2_K,prompt rows (options),lost,4,13,'.',0.11298341391470863
+Q2_K,prompt rows (options),lost,5,323,' and',0.10908815186169739
+Q2_K,prompt rows (options),lost,6,279,' the',0.10564188566365156
+Q2_K,prompt rows (options),lost,7,518,' at',0.10148793063460063
+Q2_K,prompt rows (options),lost,8,330,"' ""'",0.10102109388473593
+Q2_K,prompt rows (options),lost,9,220,' ',0.10069995777654873
+Q2_K,prompt rows (options),lost,10,369,' for',0.09176166943200538
+Q3_K_M,plain text,gained,1,220,' ',0.5266024298282362
+Q3_K_M,plain text,gained,2,323,' and',0.33514872224549647
+Q3_K_M,plain text,gained,3,11,"','",0.3242563887725178
+Q3_K_M,plain text,gained,4,279,' the',0.27712609970674484
+Q3_K_M,plain text,gained,5,389,' on',0.2735651445328865
+Q3_K_M,plain text,gained,6,364,""" '""",0.27063259321323835
+Q3_K_M,plain text,gained,7,1154,"' ,'",0.2697947214076246
+Q3_K_M,plain text,gained,8,304,' in',0.23418516966904063
+Q3_K_M,plain text,gained,9,438,' as',0.2339757017176372
+Q3_K_M,plain text,gained,10,311,' to',0.21805613741097613
+Q3_K_M,plain text,lost,1,1154,"' ,'",0.2951403435274403
+Q3_K_M,plain text,lost,2,320,' (',0.28131545873481356
+Q3_K_M,plain text,lost,3,659,' .',0.2731462086300796
+Q3_K_M,plain text,lost,4,304,' in',0.26749057394218684
+Q3_K_M,plain text,lost,5,220,' ',0.2239212400502723
+Q3_K_M,plain text,lost,6,264,' a',0.22245496439044826
+Q3_K_M,plain text,lost,7,481,' -',0.22119815668202766
+Q3_K_M,plain text,lost,8,323,' and',0.2138667783829074
+Q3_K_M,plain text,lost,9,279,' the',0.2126099706744868
+Q3_K_M,plain text,lost,10,448,' with',0.18621700879765396
+Q3_K_M,decision rows (og),gained,1,32,'A',0.4624113475177305
+Q3_K_M,decision rows (og),gained,2,1986,'This',0.43865248226950354
+Q3_K_M,decision rows (og),gained,3,785,'The',0.40070921985815605
+Q3_K_M,decision rows (og),gained,4,641,'In',0.35638297872340424
+Q3_K_M,decision rows (og),gained,5,334,'**',0.33191489361702126
+Q3_K_M,decision rows (og),gained,6,2132,'It',0.33156028368794327
+Q3_K_M,decision rows (og),gained,7,40,'I',0.3177304964539007
+Q3_K_M,decision rows (og),gained,8,12549,'Since',0.31560283687943264
+Q3_K_M,decision rows (og),gained,9,2679,'If',0.3141843971631206
+Q3_K_M,decision rows (og),gained,10,2121,'As',0.2872340425531915
+Q3_K_M,decision rows (og),lost,1,1249,'To',0.6609929078014184
+Q3_K_M,decision rows (og),lost,2,40,'I',0.5645390070921986
+Q3_K_M,decision rows (og),lost,3,2132,'It',0.5124113475177305
+Q3_K_M,decision rows (og),lost,4,2610,'You',0.4925531914893617
+Q3_K_M,decision rows (og),lost,5,641,'In',0.4918439716312057
+Q3_K_M,decision rows (og),lost,6,3862,'There',0.4819148936170213
+Q3_K_M,decision rows (og),lost,7,2121,'As',0.46418439716312054
+Q3_K_M,decision rows (og),lost,8,785,'The',0.4478723404255319
+Q3_K_M,decision rows (og),lost,9,16,'1',0.4351063829787234
+Q3_K_M,decision rows (og),lost,10,11190,'According',0.4117021276595745
+Q3_K_M,answer rows (og),gained,1,11,"','",0.3316735509911541
+Q3_K_M,answer rows (og),gained,2,220,' ',0.3219411908938305
+Q3_K_M,answer rows (og),gained,3,13,'.',0.2683754880325921
+Q3_K_M,answer rows (og),gained,4,320,' (',0.26364133612478546
+Q3_K_M,answer rows (og),gained,5,264,' a',0.20694468020898169
+Q3_K_M,answer rows (og),gained,6,330,"' ""'",0.19281766913747903
+Q3_K_M,answer rows (og),gained,7,323,' and',0.18557498255342425
+Q3_K_M,answer rows (og),gained,8,279,' the',0.1707123861257285
+Q3_K_M,answer rows (og),gained,9,389,' on',0.16748712725626663
+Q3_K_M,answer rows (og),gained,10,518,' at',0.165619872121315
+Q3_K_M,answer rows (og),lost,1,220,' ',0.2491182406307173
+Q3_K_M,answer rows (og),lost,2,11,"','",0.23627378864180765
+Q3_K_M,answer rows (og),lost,3,13,'.',0.21601689960202947
+Q3_K_M,answer rows (og),lost,4,304,' in',0.19700484731888568
+Q3_K_M,answer rows (og),lost,5,264,' a',0.16248891906674964
+Q3_K_M,answer rows (og),lost,6,476,' or',0.15783021181086027
+Q3_K_M,answer rows (og),lost,7,311,' to',0.1453252607555782
+Q3_K_M,answer rows (og),lost,8,271,'\n\n',0.14360889492446105
+Q3_K_M,answer rows (og),lost,9,198,'\n',0.137875101378751
+Q3_K_M,answer rows (og),lost,10,323,' and',0.13508364925781324
+Q3_K_M,prompt rows (og),gained,1,220,' ',0.39376369178016957
+Q3_K_M,prompt rows (og),gained,2,320,' (',0.3111367749309458
+Q3_K_M,prompt rows (og),gained,3,11,"','",0.2783717496904467
+Q3_K_M,prompt rows (og),gained,4,323,' and',0.23873702257357843
+Q3_K_M,prompt rows (og),gained,5,13,'.',0.2226164396609201
+Q3_K_M,prompt rows (og),gained,6,198,'\n',0.2151157253071721
+Q3_K_M,prompt rows (og),gained,7,389,' on',0.2115082388798933
+Q3_K_M,prompt rows (og),gained,8,264,' a',0.1900061910658158
+Q3_K_M,prompt rows (og),gained,9,279,' the',0.185446232974569
+Q3_K_M,prompt rows (og),gained,10,25,':',0.18242213544147062
+Q3_K_M,prompt rows (og),lost,1,304,' in',0.23672492618344604
+Q3_K_M,prompt rows (og),lost,2,220,' ',0.22748595104295646
+Q3_K_M,prompt rows (og),lost,3,11,"','",0.2126750166682541
+Q3_K_M,prompt rows (og),lost,4,264,' a',0.1539908562720259
+Q3_K_M,prompt rows (og),lost,5,323,' and',0.1496332984093723
+Q3_K_M,prompt rows (og),lost,6,13,'.',0.14722830745785312
+Q3_K_M,prompt rows (og),lost,7,476,' or',0.13264358510334318
+Q3_K_M,prompt rows (og),lost,8,279,' the',0.13140537194018478
+Q3_K_M,prompt rows (og),lost,9,311,' to',0.1285241451566816
+Q3_K_M,prompt rows (og),lost,10,12,'-',0.11696352033527002
+Q3_K_M,decision rows (options),gained,1,71703,'Assistant',0.9186893203883495
+Q3_K_M,decision rows (options),gained,2,2610,'You',0.9012135922330097
+Q3_K_M,decision rows (options),gained,3,16141,'Answer',0.9004854368932039
+Q3_K_M,decision rows (options),gained,4,641,'In',0.7533980582524272
+Q3_K_M,decision rows (options),gained,5,1249,'To',0.7444174757281553
+Q3_K_M,decision rows (options),gained,6,7771,'Your',0.7417475728155339
+Q3_K_M,decision rows (options),gained,7,2461,'For',0.6854368932038835
+Q3_K_M,decision rows (options),gained,8,5501,'Please',0.6733009708737864
+Q3_K_M,decision rows (options),gained,9,785,'The',0.6711165048543689
+Q3_K_M,decision rows (options),gained,10,2679,'If',0.6279126213592233
+Q3_K_M,decision rows (options),lost,1,8304,'Step',0.6975728155339805
+Q3_K_M,decision rows (options),lost,2,2753,'No',0.6308252427184466
+Q3_K_M,decision rows (options),lost,3,20629,'Both',0.5788834951456311
+Q3_K_M,decision rows (options),lost,4,4064,'None',0.5303398058252428
+Q3_K_M,decision rows (options),lost,5,45,'N',0.49514563106796117
+Q3_K_M,decision rows (options),lost,6,1986,'This',0.48470873786407764
+Q3_K_M,decision rows (options),lost,7,2623,'Not',0.4779126213592233
+Q3_K_M,decision rows (options),lost,8,62195,'Neither',0.4754854368932039
+Q3_K_M,decision rows (options),lost,9,33,'B',0.47524271844660193
+Q3_K_M,decision rows (options),lost,10,5341,'Option',0.470873786407767
+Q3_K_M,prompt rows (options),gained,1,220,' ',0.39919597033653875
+Q3_K_M,prompt rows (options),gained,2,323,' and',0.2977050662194549
+Q3_K_M,prompt rows (options),gained,3,320,' (',0.28389324008492267
+Q3_K_M,prompt rows (options),gained,4,11,"','",0.2391720635373737
+Q3_K_M,prompt rows (options),gained,5,25,':',0.23211301612222202
+Q3_K_M,prompt rows (options),gained,6,279,' the',0.22596682782941727
+Q3_K_M,prompt rows (options),gained,7,198,'\n',0.2135703793568952
+Q3_K_M,prompt rows (options),gained,8,389,' on',0.20872954987422168
+Q3_K_M,prompt rows (options),gained,9,13,'.',0.20246442228208833
+Q3_K_M,prompt rows (options),gained,10,438,' as',0.1942576106284158
+Q3_K_M,prompt rows (options),lost,1,220,' ',0.276917450179301
+Q3_K_M,prompt rows (options),lost,2,11,"','",0.26708414360731003
+Q3_K_M,prompt rows (options),lost,3,304,' in',0.24734319340124766
+Q3_K_M,prompt rows (options),lost,4,13,'.',0.21354956497951272
+Q3_K_M,prompt rows (options),lost,5,323,' and',0.1963806771214311
+Q3_K_M,prompt rows (options),lost,6,198,'\n',0.19147443102412684
+Q3_K_M,prompt rows (options),lost,7,264,' a',0.18779028622742383
+Q3_K_M,prompt rows (options),lost,8,279,' the',0.1806985305049568
+Q3_K_M,prompt rows (options),lost,9,320,' (',0.17800158189268106
+Q3_K_M,prompt rows (options),lost,10,330,"' ""'",0.16991370953833712
+Q4_K_M,plain text,gained,1,220,' ',0.7620444072056975
+Q4_K_M,plain text,gained,2,11,"','",0.4187264348554671
+Q4_K_M,plain text,gained,3,320,' (',0.3948470883954755
+Q4_K_M,plain text,gained,4,323,' and',0.36321742773355675
+Q4_K_M,plain text,gained,5,364,""" '""",0.3481357352325094
+Q4_K_M,plain text,gained,6,279,' the',0.32446585672392125
+Q4_K_M,plain text,gained,7,389,' on',0.2999581064097193
+Q4_K_M,plain text,gained,8,438,' as',0.2434017595307918
+Q4_K_M,plain text,gained,9,518,' at',0.23292836196062003
+Q4_K_M,plain text,gained,10,311,' to',0.23020527859237536
+Q4_K_M,plain text,lost,1,1154,"' ,'",0.3447842480100545
+Q4_K_M,plain text,lost,2,304,' in',0.31503979891076667
+Q4_K_M,plain text,lost,3,659,' .',0.2565982404692082
+Q4_K_M,plain text,lost,4,264,' a',0.2287390029325513
+Q4_K_M,plain text,lost,5,448,' with',0.18684541265186427
+Q4_K_M,plain text,lost,6,323,' and',0.18475073313782991
+Q4_K_M,plain text,lost,7,9902,' ``',0.18265605362379556
+Q4_K_M,plain text,lost,8,279,' the',0.16652702136573105
+Q4_K_M,plain text,lost,9,2587,' ;',0.16024298282362798
+Q4_K_M,plain text,lost,10,481,' -',0.1508169250104734
+Q4_K_M,decision rows (og),gained,1,785,'The',0.5531914893617021
+Q4_K_M,decision rows (og),gained,2,32,'A',0.4875886524822695
+Q4_K_M,decision rows (og),gained,3,3862,'There',0.474468085106383
+Q4_K_M,decision rows (og),gained,4,2132,'It',0.474468085106383
+Q4_K_M,decision rows (og),gained,5,641,'In',0.474468085106383
+Q4_K_M,decision rows (og),gained,6,40,'I',0.4581560283687943
+Q4_K_M,decision rows (og),gained,7,12549,'Since',0.4542553191489362
+Q4_K_M,decision rows (og),gained,8,2679,'If',0.4478723404255319
+Q4_K_M,decision rows (og),gained,9,8420,'Here',0.3964539007092199
+Q4_K_M,decision rows (og),gained,10,12,'-',0.3645390070921986
+Q4_K_M,decision rows (og),lost,1,2610,'You',0.5304964539007092
+Q4_K_M,decision rows (og),lost,2,1249,'To',0.5152482269503547
+Q4_K_M,decision rows (og),lost,3,1986,'This',0.4549645390070922
+Q4_K_M,decision rows (og),lost,4,40,'I',0.4400709219858156
+Q4_K_M,decision rows (og),lost,5,2121,'As',0.42872340425531913
+Q4_K_M,decision rows (og),lost,6,1,"'""'",0.4046099290780142
+Q4_K_M,decision rows (og),lost,7,641,'In',0.3769503546099291
+Q4_K_M,decision rows (og),lost,8,2132,'It',0.37163120567375885
+Q4_K_M,decision rows (og),lost,9,16,'1',0.36418439716312057
+Q4_K_M,decision rows (og),lost,10,32,'A',0.350354609929078
+Q4_K_M,answer rows (og),gained,1,220,' ',0.3778645391274826
+Q4_K_M,answer rows (og),gained,2,11,"','",0.2889341556800392
+Q4_K_M,answer rows (og),gained,3,13,'.',0.250683717158
+Q4_K_M,answer rows (og),gained,4,320,' (',0.21182972142062279
+Q4_K_M,answer rows (og),gained,5,25,':',0.17874724155491428
+Q4_K_M,answer rows (og),gained,6,323,' and',0.17444689639563177
+Q4_K_M,answer rows (og),gained,7,389,' on',0.17093872008148023
+Q4_K_M,answer rows (og),gained,8,264,' a',0.1690526037835493
+Q4_K_M,answer rows (og),gained,9,279,' the',0.16412984024594957
+Q4_K_M,answer rows (og),gained,10,518,' at',0.15683057017295687
+Q4_K_M,answer rows (og),lost,1,11,"','",0.2627925837907165
+Q4_K_M,answer rows (og),lost,2,13,'.',0.23338803070597333
+Q4_K_M,answer rows (og),lost,3,304,' in',0.2321243327863596
+Q4_K_M,answer rows (og),lost,4,220,' ',0.20864218487711952
+Q4_K_M,answer rows (og),lost,5,264,' a',0.18466964673041739
+Q4_K_M,answer rows (og),lost,6,271,'\n\n',0.1731266149870801
+Q4_K_M,answer rows (og),lost,7,198,'\n',0.15841490786321885
+Q4_K_M,answer rows (og),lost,8,476,' or',0.1512099436051227
+Q4_K_M,answer rows (og),lost,9,323,' and',0.13961032837284748
+Q4_K_M,answer rows (og),lost,10,382,'.\n\n',0.13672457043701314
+Q4_K_M,prompt rows (og),gained,1,220,' ',0.4941780169539956
+Q4_K_M,prompt rows (og),gained,2,320,' (',0.3482355462424993
+Q4_K_M,prompt rows (og),gained,3,11,"','",0.3095294789979998
+Q4_K_M,prompt rows (og),gained,4,389,' on',0.24383274597580723
+Q4_K_M,prompt rows (og),gained,5,323,' and',0.24276121535384323
+Q4_K_M,prompt rows (og),gained,6,13,'.',0.20679350414325173
+Q4_K_M,prompt rows (og),gained,7,25,':',0.20611486808267454
+Q4_K_M,prompt rows (og),gained,8,279,' the',0.20400752452614535
+Q4_K_M,prompt rows (og),gained,9,518,' at',0.19073245070959138
+Q4_K_M,prompt rows (og),gained,10,311,' to',0.16815887227354986
+Q4_K_M,prompt rows (og),lost,1,304,' in',0.2578340794361368
+Q4_K_M,prompt rows (og),lost,2,264,' a',0.1891251547766454
+Q4_K_M,prompt rows (og),lost,3,11,"','",0.1802433565101438
+Q4_K_M,prompt rows (og),lost,4,220,' ',0.17836222497380702
+Q4_K_M,prompt rows (og),lost,5,198,'\n',0.17338556052957424
+Q4_K_M,prompt rows (og),lost,6,13,'.',0.1530383846080579
+Q4_K_M,prompt rows (og),lost,7,323,' and',0.14826412039241832
+Q4_K_M,prompt rows (og),lost,8,271,'\n\n',0.1324054671873512
+Q4_K_M,prompt rows (og),lost,9,311,' to',0.128928945613868
+Q4_K_M,prompt rows (og),lost,10,448,' with',0.1261072483093628
+Q4_K_M,decision rows (options),gained,1,2610,'You',0.8351941747572815
+Q4_K_M,decision rows (options),gained,2,5341,'Option',0.7983009708737864
+Q4_K_M,decision rows (options),gained,3,1654,'We',0.7970873786407767
+Q4_K_M,decision rows (options),gained,4,641,'In',0.7895631067961165
+Q4_K_M,decision rows (options),gained,5,2132,'It',0.7861650485436893
+Q4_K_M,decision rows (options),gained,6,785,'The',0.7805825242718447
+Q4_K_M,decision rows (options),gained,7,16141,'Answer',0.7604368932038835
+Q4_K_M,decision rows (options),gained,8,3862,'There',0.7558252427184466
+Q4_K_M,decision rows (options),gained,9,40,'I',0.7291262135922331
+Q4_K_M,decision rows (options),gained,10,1986,'This',0.6844660194174758
+Q4_K_M,decision rows (options),lost,1,2753,'No',0.4621359223300971
+Q4_K_M,decision rows (options),lost,2,17,'2',0.3924757281553398
+Q4_K_M,decision rows (options),lost,3,2623,'Not',0.3516990291262136
+Q4_K_M,decision rows (options),lost,4,32,'A',0.34320388349514563
+Q4_K_M,decision rows (options),lost,5,2461,'For',0.337621359223301
+Q4_K_M,decision rows (options),lost,6,1249,'To',0.3359223300970874
+Q4_K_M,decision rows (options),lost,7,62195,'Neither',0.333252427184466
+Q4_K_M,decision rows (options),lost,8,63718,'Unc',0.32548543689320386
+Q4_K_M,decision rows (options),lost,9,2833,'Number',0.29563106796116506
+Q4_K_M,decision rows (options),lost,10,4064,'None',0.29320388349514565
+Q4_K_M,prompt rows (options),gained,1,220,' ',0.5883837933310735
+Q4_K_M,prompt rows (options),gained,2,320,' (',0.3667612234096329
+Q4_K_M,prompt rows (options),gained,3,323,' and',0.3088764399088925
+Q4_K_M,prompt rows (options),gained,4,11,"','",0.29528762496060135
+Q4_K_M,prompt rows (options),gained,5,25,':',0.2655438796810048
+Q4_K_M,prompt rows (options),gained,6,279,' the',0.2566085648189447
+Q4_K_M,prompt rows (options),gained,7,13,'.',0.23492593055134312
+Q4_K_M,prompt rows (options),gained,8,389,' on',0.23300803434966966
+Q4_K_M,prompt rows (options),gained,9,198,'\n',0.2158540139040041
+Q4_K_M,prompt rows (options),gained,10,481,' -',0.20918151921167033
+Q4_K_M,prompt rows (options),lost,1,304,' in',0.2758351025554108
+Q4_K_M,prompt rows (options),lost,2,11,"','",0.21401640172937741
+Q4_K_M,prompt rows (options),lost,3,264,' a',0.20007076888310052
+Q4_K_M,prompt rows (options),lost,4,198,'\n',0.19202155180103833
+Q4_K_M,prompt rows (options),lost,5,323,' and',0.18841769103138215
+Q4_K_M,prompt rows (options),lost,6,13,'.',0.17763287006476244
+Q4_K_M,prompt rows (options),lost,7,220,' ',0.1597116911384275
+Q4_K_M,prompt rows (options),lost,8,448,' with',0.15620298180823416
+Q4_K_M,prompt rows (options),lost,9,279,' the',0.14998245645334904
+Q4_K_M,prompt rows (options),lost,10,624,'.\n',0.13756222012096125
+Q5_K_M,plain text,gained,1,220,' ',0.6089233347297863
+Q5_K_M,plain text,gained,2,1154,"' ,'",0.46941767909509846
+Q5_K_M,plain text,gained,3,320,' (',0.37075827398408046
+Q5_K_M,plain text,gained,4,323,' and',0.3586091328026812
+Q5_K_M,plain text,gained,5,11,"','",0.30749895266024296
+Q5_K_M,plain text,gained,6,279,' the',0.28403854210305823
+Q5_K_M,plain text,gained,7,330,"' ""'",0.2802681189777964
+Q5_K_M,plain text,gained,8,364,""" '""",0.26120653540008376
+Q5_K_M,plain text,gained,9,549,' :',0.24549643904482615
+Q5_K_M,plain text,gained,10,659,' .',0.2339757017176372
+Q5_K_M,plain text,lost,1,304,' in',0.3563049853372434
+Q5_K_M,plain text,lost,2,264,' a',0.24570590699622957
+Q5_K_M,plain text,lost,3,481,' -',0.24214495182237117
+Q5_K_M,plain text,lost,4,659,' .',0.22706325932132385
+Q5_K_M,plain text,lost,5,1177,' --',0.218475073313783
+Q5_K_M,plain text,lost,6,279,' the',0.20590699622957687
+Q5_K_M,plain text,lost,7,518,' at',0.20234604105571846
+Q5_K_M,plain text,lost,8,311,' to',0.19962295768747382
+Q5_K_M,plain text,lost,9,323,' and',0.1977377461248429
+Q5_K_M,plain text,lost,10,825,' one',0.195852534562212
+Q5_K_M,decision rows (og),gained,1,32,'A',0.601063829787234
+Q5_K_M,decision rows (og),gained,2,40,'I',0.45673758865248226
+Q5_K_M,decision rows (og),gained,3,785,'The',0.41631205673758864
+Q5_K_M,decision rows (og),gained,4,2132,'It',0.3801418439716312
+Q5_K_M,decision rows (og),gained,5,49,'R',0.37624113475177307
+Q5_K_M,decision rows (og),gained,6,44,'M',0.36312056737588655
+Q5_K_M,decision rows (og),gained,7,36,'E',0.35815602836879434
+Q5_K_M,decision rows (og),gained,8,35,'D',0.3546099290780142
+Q5_K_M,decision rows (og),gained,9,16,'1',0.3375886524822695
+Q5_K_M,decision rows (og),gained,10,2121,'As',0.3312056737588652
+Q5_K_M,decision rows (og),lost,1,1249,'To',0.7666666666666667
+Q5_K_M,decision rows (og),lost,2,641,'In',0.6634751773049645
+Q5_K_M,decision rows (og),lost,3,2610,'You',0.6223404255319149
+Q5_K_M,decision rows (og),lost,4,1986,'This',0.5180851063829788
+Q5_K_M,decision rows (og),lost,5,2132,'It',0.4542553191489362
+Q5_K_M,decision rows (og),lost,6,785,'The',0.43368794326241134
+Q5_K_M,decision rows (og),lost,7,1654,'We',0.42907801418439717
+Q5_K_M,decision rows (og),lost,8,40,'I',0.42730496453900707
+Q5_K_M,decision rows (og),lost,9,3862,'There',0.4148936170212766
+Q5_K_M,decision rows (og),lost,10,2679,'If',0.4067375886524823
+Q5_K_M,answer rows (og),gained,1,11,"','",0.3405382975914295
+Q5_K_M,answer rows (og),gained,2,220,' ',0.290688243837115
+Q5_K_M,answer rows (og),gained,3,13,'.',0.23399158792131122
+Q5_K_M,answer rows (og),gained,4,264,' a',0.19147852656594805
+Q5_K_M,answer rows (og),gained,5,330,"' ""'",0.18359456044059677
+Q5_K_M,answer rows (og),gained,6,323,' and',0.1733152266168732
+Q5_K_M,answer rows (og),gained,7,198,'\n',0.1715045549708595
+Q5_K_M,answer rows (og),gained,8,279,' the',0.16373375582338406
+Q5_K_M,answer rows (og),gained,9,320,' (',0.15784907297383957
+Q5_K_M,answer rows (og),gained,10,271,'\n\n',0.13108508270619967
+Q5_K_M,answer rows (og),lost,1,220,' ',0.27297761179954355
+Q5_K_M,answer rows (og),lost,2,13,'.',0.251966276240593
+Q5_K_M,answer rows (og),lost,3,304,' in',0.24312039080329692
+Q5_K_M,answer rows (og),lost,4,11,"','",0.22625851109979442
+Q5_K_M,answer rows (og),lost,5,311,' to',0.17084441426658367
+Q5_K_M,answer rows (og),lost,6,264,' a',0.16629887398857013
+Q5_K_M,answer rows (og),lost,7,320,' (',0.1548312868971501
+Q5_K_M,answer rows (og),lost,8,323,' and',0.13855410324600614
+Q5_K_M,answer rows (og),lost,9,476,' or',0.1344235085535374
+Q5_K_M,answer rows (og),lost,10,271,'\n\n',0.12919896640826872
+Q5_K_M,prompt rows (og),gained,1,220,' ',0.42879083722259265
+Q5_K_M,prompt rows (og),gained,2,11,"','",0.33505571959234215
+Q5_K_M,prompt rows (og),gained,3,320,' (',0.26259643775597674
+Q5_K_M,prompt rows (og),gained,4,323,' and',0.2438446518716068
+Q5_K_M,prompt rows (og),gained,5,25,':',0.2258429374226117
+Q5_K_M,prompt rows (og),gained,6,330,"' ""'",0.21052004952852651
+Q5_K_M,prompt rows (og),gained,7,264,' a',0.1862439279931422
+Q5_K_M,prompt rows (og),gained,8,13,'.',0.1853628917039718
+Q5_K_M,prompt rows (og),gained,9,389,' on',0.18276740641965902
+Q5_K_M,prompt rows (og),gained,10,279,' the',0.18133869892370702
+Q5_K_M,prompt rows (og),lost,1,304,' in',0.2681326793027907
+Q5_K_M,prompt rows (og),lost,2,220,' ',0.20609105629107535
+Q5_K_M,prompt rows (og),lost,3,198,'\n',0.20051909705686255
+Q5_K_M,prompt rows (og),lost,4,13,'.',0.17625488141727783
+Q5_K_M,prompt rows (og),lost,5,11,"','",0.16912324983331745
+Q5_K_M,prompt rows (og),lost,6,311,' to',0.16209877131155348
+Q5_K_M,prompt rows (og),lost,7,264,' a',0.1615630060005715
+Q5_K_M,prompt rows (og),lost,8,323,' and',0.15052624059434233
+Q5_K_M,prompt rows (og),lost,9,518,' at',0.14156110105724354
+Q5_K_M,prompt rows (og),lost,10,504,' from',0.13948947518811317
+Q5_K_M,decision rows (options),gained,1,32,'A',0.6101941747572815
+Q5_K_M,decision rows (options),gained,2,785,'The',0.6065533980582525
+Q5_K_M,decision rows (options),gained,3,2679,'If',0.5735436893203884
+Q5_K_M,decision rows (options),gained,4,58,'[',0.5643203883495146
+Q5_K_M,decision rows (options),gained,5,5341,'Option',0.5558252427184466
+Q5_K_M,decision rows (options),gained,6,2132,'It',0.5359223300970873
+Q5_K_M,decision rows (options),gained,7,33,'B',0.5274271844660194
+Q5_K_M,decision rows (options),gained,8,1654,'We',0.5223300970873787
+Q5_K_M,decision rows (options),gained,9,16141,'Answer',0.5194174757281553
+Q5_K_M,decision rows (options),gained,10,40,'I',0.48762135922330097
+Q5_K_M,decision rows (options),lost,1,641,'In',0.6063106796116505
+Q5_K_M,decision rows (options),lost,2,8304,'Step',0.5779126213592233
+Q5_K_M,decision rows (options),lost,3,1249,'To',0.5628640776699029
+Q5_K_M,decision rows (options),lost,4,34,'C',0.5121359223300971
+Q5_K_M,decision rows (options),lost,5,1986,'This',0.48689320388349516
+Q5_K_M,decision rows (options),lost,6,2753,'No',0.4837378640776699
+Q5_K_M,decision rows (options),lost,7,16141,'Answer',0.46771844660194173
+Q5_K_M,decision rows (options),lost,8,2461,'For',0.466747572815534
+Q5_K_M,decision rows (options),lost,9,4064,'None',0.45315533980582523
+Q5_K_M,decision rows (options),lost,10,28715,'Based',0.437621359223301
+Q5_K_M,prompt rows (options),gained,1,220,' ',0.4350531956016247
+Q5_K_M,prompt rows (options),gained,2,323,' and',0.30380367879252823
+Q5_K_M,prompt rows (options),gained,3,11,"','",0.29442828852295233
+Q5_K_M,prompt rows (options),gained,4,25,':',0.27121728425897845
+Q5_K_M,prompt rows (options),gained,5,320,' (',0.26848762733938736
+Q5_K_M,prompt rows (options),gained,6,330,"' ""'",0.2375961178212699
+Q5_K_M,prompt rows (options),gained,7,279,' the',0.2203915481733897
+Q5_K_M,prompt rows (options),gained,8,13,'.',0.1867911961130637
+Q5_K_M,prompt rows (options),gained,9,476,' or',0.18252424874965062
+Q5_K_M,prompt rows (options),gained,10,198,'\n',0.1694885015432374
+Q5_K_M,prompt rows (options),lost,1,304,' in',0.3125457172931794
+Q5_K_M,prompt rows (options),lost,2,220,' ',0.24889237777500253
+Q5_K_M,prompt rows (options),lost,3,198,'\n',0.23476536249724952
+Q5_K_M,prompt rows (options),lost,4,11,"','",0.22820883362176114
+Q5_K_M,prompt rows (options),lost,5,13,'.',0.2256516386861965
+Q5_K_M,prompt rows (options),lost,6,264,' a',0.2022533050257801
+Q5_K_M,prompt rows (options),lost,7,323,' and',0.19960095865075259
+Q5_K_M,prompt rows (options),lost,8,320,' (',0.19689806307351043
+Q5_K_M,prompt rows (options),lost,9,504,' from',0.19341908856814924
+Q5_K_M,prompt rows (options),lost,10,279,' the',0.18051417459099747
+Q6_K,plain text,gained,1,220,' ',0.5498533724340176
+Q6_K,plain text,gained,2,1154,"' ,'",0.511520737327189
+Q6_K,plain text,gained,3,364,""" '""",0.3745286971093423
+Q6_K,plain text,gained,4,11,"','",0.3586091328026812
+Q6_K,plain text,gained,5,323,' and',0.34122329283619607
+Q6_K,plain text,gained,6,320,' (',0.30435693338919145
+Q6_K,plain text,gained,7,2503,' ...',0.28131545873481356
+Q6_K,plain text,gained,8,330,"' ""'",0.2691663175534143
+Q6_K,plain text,gained,9,438,' as',0.2691663175534143
+Q6_K,plain text,gained,10,279,' the',0.25094260578131544
+Q6_K,plain text,lost,1,304,' in',0.3824884792626728
+Q6_K,plain text,lost,2,481,' -',0.26392961876832843
+Q6_K,plain text,lost,3,264,' a',0.24298282362798493
+Q6_K,plain text,lost,4,659,' .',0.22790113112693758
+Q6_K,plain text,lost,5,279,' the',0.2251780477586929
+Q6_K,plain text,lost,6,518,' at',0.21428571428571427
+Q6_K,plain text,lost,7,323,' and',0.21323837452869712
+Q6_K,plain text,lost,8,1177,' --',0.2119815668202765
+Q6_K,plain text,lost,9,825,' one',0.2084206116464181
+Q6_K,plain text,lost,10,320,' (',0.20318391286133222
+Q6_K,decision rows (og),gained,1,40,'I',0.5581560283687943
+Q6_K,decision rows (og),gained,2,785,'The',0.4421985815602837
+Q6_K,decision rows (og),gained,3,2121,'As',0.425177304964539
+Q6_K,decision rows (og),gained,4,2132,'It',0.4095744680851064
+Q6_K,decision rows (og),gained,5,8420,'Here',0.3971631205673759
+Q6_K,decision rows (og),gained,6,32,'A',0.3840425531914894
+Q6_K,decision rows (og),gained,7,44,'M',0.374113475177305
+Q6_K,decision rows (og),gained,8,35,'D',0.3698581560283688
+Q6_K,decision rows (og),gained,9,49,'R',0.3343971631205674
+Q6_K,decision rows (og),gained,10,1249,'To',0.32092198581560283
+Q6_K,decision rows (og),lost,1,641,'In',0.6492907801418439
+Q6_K,decision rows (og),lost,2,1986,'This',0.5858156028368794
+Q6_K,decision rows (og),lost,3,2610,'You',0.5627659574468085
+Q6_K,decision rows (og),lost,4,1249,'To',0.5060283687943262
+Q6_K,decision rows (og),lost,5,2132,'It',0.42836879432624114
+Q6_K,decision rows (og),lost,6,785,'The',0.4269503546099291
+Q6_K,decision rows (og),lost,7,3862,'There',0.425886524822695
+Q6_K,decision rows (og),lost,8,16,'1',0.4148936170212766
+Q6_K,decision rows (og),lost,9,1654,'We',0.4127659574468085
+Q6_K,decision rows (og),lost,10,2679,'If',0.40638297872340423
+Q6_K,answer rows (og),gained,1,11,"','",0.3352948942831815
+Q6_K,answer rows (og),gained,2,220,' ',0.2690544898998472
+Q6_K,answer rows (og),gained,3,264,' a',0.1603576076500877
+Q6_K,answer rows (og),gained,4,330,"' ""'",0.14730568286840567
+Q6_K,answer rows (og),gained,5,323,' and',0.14566476168920575
+Q6_K,answer rows (og),gained,6,13,'.',0.14200569607121974
+Q6_K,answer rows (og),gained,7,279,' the',0.1362530413625304
+Q6_K,answer rows (og),gained,8,320,' (',0.13463098134630982
+Q6_K,answer rows (og),gained,9,25,':',0.1309530545653445
+Q6_K,answer rows (og),gained,10,198,'\n',0.12891604896357908
+Q6_K,answer rows (og),lost,1,13,'.',0.32182802391595466
+Q6_K,answer rows (og),lost,2,220,' ',0.3024198872102454
+Q6_K,answer rows (og),lost,3,304,' in',0.2612836907523718
+Q6_K,answer rows (og),lost,4,11,"','",0.22565495388445653
+Q6_K,answer rows (og),lost,5,264,' a',0.19138422075105152
+Q6_K,answer rows (og),lost,6,320,' (',0.16948641053207342
+Q6_K,answer rows (og),lost,7,311,' to',0.16769460004903902
+Q6_K,answer rows (og),lost,8,323,' and',0.15471811991927423
+Q6_K,answer rows (og),lost,9,476,' or',0.15437861898564664
+Q6_K,answer rows (og),lost,10,279,' the',0.15030460778211585
+Q6_K,prompt rows (og),gained,1,220,' ',0.43580340984855703
+Q6_K,prompt rows (og),gained,2,11,"','",0.3963234593770835
+Q6_K,prompt rows (og),gained,3,320,' (',0.28661062958376987
+Q6_K,prompt rows (og),gained,4,330,"' ""'",0.22723592723116487
+Q6_K,prompt rows (og),gained,5,25,':',0.2241642061148681
+Q6_K,prompt rows (og),gained,6,323,' and',0.2201757310220021
+Q6_K,prompt rows (og),gained,7,198,'\n',0.19549480902943137
+Q6_K,prompt rows (og),gained,8,271,'\n\n',0.16863510810553387
+Q6_K,prompt rows (og),gained,9,389,' on',0.16357510239070389
+Q6_K,prompt rows (og),gained,10,458,' an',0.1621106772073531
+Q6_K,prompt rows (og),lost,1,304,' in',0.3115534812839318
+Q6_K,prompt rows (og),lost,2,13,'.',0.22014001333460329
+Q6_K,prompt rows (og),lost,3,264,' a',0.20109058005524336
+Q6_K,prompt rows (og),lost,4,220,' ',0.20012620249547575
+Q6_K,prompt rows (og),lost,5,323,' and',0.16482522144966189
+Q6_K,prompt rows (og),lost,6,504,' from',0.15736022478331269
+Q6_K,prompt rows (og),lost,7,518,' at',0.1539908562720259
+Q6_K,prompt rows (og),lost,8,279,' the',0.14066815887227355
+Q6_K,prompt rows (og),lost,9,311,' to',0.13712020192399277
+Q6_K,prompt rows (og),lost,10,448,' with',0.13522716449185637
+Q6_K,decision rows (options),gained,1,58,'[',0.6973300970873786
+Q6_K,decision rows (options),gained,2,32,'A',0.6691747572815534
+Q6_K,decision rows (options),gained,3,16141,'Answer',0.5895631067961165
+Q6_K,decision rows (options),gained,4,33,'B',0.5021844660194175
+Q6_K,decision rows (options),gained,5,23,'8',0.48058252427184467
+Q6_K,decision rows (options),gained,6,20,'5',0.4733009708737864
+Q6_K,decision rows (options),gained,7,22,'7',0.4691747572815534
+Q6_K,decision rows (options),gained,8,24,'9',0.46747572815533983
+Q6_K,decision rows (options),gained,9,19,'4',0.46553398058252426
+Q6_K,decision rows (options),gained,10,21,'6',0.4546116504854369
+Q6_K,decision rows (options),lost,1,28715,'Based',0.6713592233009709
+Q6_K,decision rows (options),lost,2,1249,'To',0.65
+Q6_K,decision rows (options),lost,3,8304,'Step',0.6444174757281553
+Q6_K,decision rows (options),lost,4,641,'In',0.6398058252427185
+Q6_K,decision rows (options),lost,5,1986,'This',0.6075242718446602
+Q6_K,decision rows (options),lost,6,2461,'For',0.6055825242718447
+Q6_K,decision rows (options),lost,7,2132,'It',0.5730582524271844
+Q6_K,decision rows (options),lost,8,34,'C',0.5703883495145631
+Q6_K,decision rows (options),lost,9,785,'The',0.5599514563106797
+Q6_K,decision rows (options),lost,10,40,'I',0.5575242718446602
+Q6_K,prompt rows (options),gained,1,220,' ',0.47384524807764355
+Q6_K,prompt rows (options),gained,2,11,"','",0.3910248404726648
+Q6_K,prompt rows (options),gained,3,320,' (',0.3239728104761735
+Q6_K,prompt rows (options),gained,4,25,':',0.29895095537992183
+Q6_K,prompt rows (options),gained,5,323,' and',0.2880709829738393
+Q6_K,prompt rows (options),gained,6,198,'\n',0.2753593453580965
+Q6_K,prompt rows (options),gained,7,330,"' ""'",0.25511290312988766
+Q6_K,prompt rows (options),gained,8,476,' or',0.1952894090500913
+Q6_K,prompt rows (options),gained,9,279,' the',0.1886317817701736
+Q6_K,prompt rows (options),gained,10,271,'\n\n',0.18384150148971473
+Q6_K,prompt rows (options),lost,1,304,' in',0.33343740522024584
+Q6_K,prompt rows (options),lost,2,13,'.',0.25604360314713387
+Q6_K,prompt rows (options),lost,3,220,' ',0.21586888131642015
+Q6_K,prompt rows (options),lost,4,323,' and',0.2054557456602023
+Q6_K,prompt rows (options),lost,5,504,' from',0.20528031019369264
+Q6_K,prompt rows (options),lost,6,279,' the',0.19624092344472
+Q6_K,prompt rows (options),lost,7,264,' a',0.19199181697620618
+Q6_K,prompt rows (options),lost,8,315,' of',0.1677044120533086
+Q6_K,prompt rows (options),lost,9,448,' with',0.1641629944157999
+Q6_K,prompt rows (options),lost,10,198,'\n',0.15757970419796258
+Q8_0,plain text,gained,1,320,' (',0.46292417260159197
+Q8_0,plain text,gained,2,220,' ',0.39233347297863425
+Q8_0,plain text,gained,3,1154,"' ,'",0.35902806870548803
+Q8_0,plain text,gained,4,11,"','",0.3523250942605781
+Q8_0,plain text,gained,5,659,' .',0.3433179723502304
+Q8_0,plain text,gained,6,279,' the',0.2970255550900712
+Q8_0,plain text,gained,7,330,"' ""'",0.2892752408881441
+Q8_0,plain text,gained,8,508,' [',0.27880184331797236
+Q8_0,plain text,gained,9,323,' and',0.25261834939254296
+Q8_0,plain text,gained,10,304,' in',0.24423963133640553
+Q8_0,plain text,lost,1,220,' ',0.3165060745705907
+Q8_0,plain text,lost,2,323,' and',0.29136992040217846
+Q8_0,plain text,lost,3,304,' in',0.2576455802262254
+Q8_0,plain text,lost,4,481,' -',0.23460410557184752
+Q8_0,plain text,lost,5,1154,"' ,'",0.22475911185588604
+Q8_0,plain text,lost,6,364,""" '""",0.21994134897360704
+Q8_0,plain text,lost,7,311,' to',0.21051529116045245
+Q8_0,plain text,lost,8,518,' at',0.2042312526183494
+Q8_0,plain text,lost,9,279,' the',0.19522413070800168
+Q8_0,plain text,lost,10,315,' of',0.1809803100125681
+Q8_0,decision rows (og),gained,1,2121,'As',0.5429078014184398
+Q8_0,decision rows (og),gained,2,40,'I',0.5290780141843971
+Q8_0,decision rows (og),gained,3,785,'The',0.4475177304964539
+Q8_0,decision rows (og),gained,4,32,'A',0.41099290780141845
+Q8_0,decision rows (og),gained,5,2132,'It',0.3617021276595745
+Q8_0,decision rows (og),gained,6,641,'In',0.3425531914893617
+Q8_0,decision rows (og),gained,7,8420,'Here',0.3141843971631206
+Q8_0,decision rows (og),gained,8,16,'1',0.30425531914893617
+Q8_0,decision rows (og),gained,9,50,'S',0.30354609929078014
+Q8_0,decision rows (og),gained,10,1249,'To',0.30354609929078014
+Q8_0,decision rows (og),lost,1,2610,'You',0.5833333333333334
+Q8_0,decision rows (og),lost,2,1986,'This',0.5432624113475177
+Q8_0,decision rows (og),lost,3,1249,'To',0.5237588652482269
+Q8_0,decision rows (og),lost,4,2132,'It',0.46914893617021275
+Q8_0,decision rows (og),lost,5,3862,'There',0.4599290780141844
+Q8_0,decision rows (og),lost,6,1,"'""'",0.42872340425531913
+Q8_0,decision rows (og),lost,7,1654,'We',0.4187943262411348
+Q8_0,decision rows (og),lost,8,785,'The',0.41808510638297874
+Q8_0,decision rows (og),lost,9,4792,'That',0.4152482269503546
+Q8_0,decision rows (og),lost,10,2679,'If',0.4106382978723404
+Q8_0,answer rows (og),gained,1,11,"','",0.32565684000075446
+Q8_0,answer rows (og),gained,2,13,'.',0.2311058299854769
+Q8_0,answer rows (og),gained,3,220,' ',0.21279164073256757
+Q8_0,answer rows (og),gained,4,264,' a',0.1968162356890926
+Q8_0,answer rows (og),gained,5,320,' (',0.18736679303645862
+Q8_0,answer rows (og),gained,6,198,'\n',0.17580490013014202
+Q8_0,answer rows (og),gained,7,279,' the',0.14822987985439182
+Q8_0,answer rows (og),gained,8,330,"' ""'",0.13666798694807522
+Q8_0,answer rows (og),gained,9,518,' at',0.13223561364793754
+Q8_0,answer rows (og),gained,10,502,' j',0.12718082196948263
+Q8_0,answer rows (og),lost,1,220,' ',0.35368452818800805
+Q8_0,answer rows (og),lost,2,13,'.',0.2501556045945793
+Q8_0,answer rows (og),lost,3,11,"','",0.24108338520153152
+Q8_0,answer rows (og),lost,4,304,' in',0.22955921462117354
+Q8_0,answer rows (og),lost,5,323,' and',0.18764971048114826
+Q8_0,answer rows (og),lost,6,311,' to',0.17022199588826648
+Q8_0,answer rows (og),lost,7,476,' or',0.15928252136026708
+Q8_0,answer rows (og),lost,8,264,' a',0.1585280748410947
+Q8_0,answer rows (og),lost,9,429,' that',0.15043663592297102
+Q8_0,answer rows (og),lost,10,271,'\n\n',0.14924838265527451
+Q8_0,prompt rows (og),gained,1,320,' (',0.35873654633774643
+Q8_0,prompt rows (og),gained,2,11,"','",0.3212567863606058
+Q8_0,prompt rows (og),gained,3,220,' ',0.3080888656062482
+Q8_0,prompt rows (og),gained,4,13,'.',0.25610772454519476
+Q8_0,prompt rows (og),gained,5,264,' a',0.21065101438232212
+Q8_0,prompt rows (og),gained,6,330,"' ""'",0.19939994285170015
+Q8_0,prompt rows (og),gained,7,198,'\n',0.1842913610820078
+Q8_0,prompt rows (og),gained,8,279,' the',0.17633822268787502
+Q8_0,prompt rows (og),gained,9,323,' and',0.16877797885512905
+Q8_0,prompt rows (og),gained,10,389,' on',0.16619439946661588
+Q8_0,prompt rows (og),lost,1,220,' ',0.3132798361748738
+Q8_0,prompt rows (og),lost,2,304,' in',0.22866463472711687
+Q8_0,prompt rows (og),lost,3,323,' and',0.2169611391561101
+Q8_0,prompt rows (og),lost,4,11,"','",0.188898942756453
+Q8_0,prompt rows (og),lost,5,311,' to',0.16294408991332507
+Q8_0,prompt rows (og),lost,6,429,' that',0.14602581198209352
+Q8_0,prompt rows (og),lost,7,264,' a',0.14043004095628156
+Q8_0,prompt rows (og),lost,8,279,' the',0.13477474045147156
+Q8_0,prompt rows (og),lost,9,315,' of',0.13361986855891037
+Q8_0,prompt rows (og),lost,10,198,'\n',0.13260786741594438
+Q8_0,decision rows (options),gained,1,58,'[',0.4609223300970874
+Q8_0,decision rows (options),gained,2,23,'8',0.4436893203883495
+Q8_0,decision rows (options),gained,3,22,'7',0.441747572815534
+Q8_0,decision rows (options),gained,4,20,'5',0.4383495145631068
+Q8_0,decision rows (options),gained,5,16141,'Answer',0.43640776699029127
+Q8_0,decision rows (options),gained,6,24,'9',0.4361650485436893
+Q8_0,decision rows (options),gained,7,33,'B',0.4140776699029126
+Q8_0,decision rows (options),gained,8,32,'A',0.39975728155339807
+Q8_0,decision rows (options),gained,9,21,'6',0.3888349514563107
+Q8_0,decision rows (options),gained,10,19,'4',0.38058252427184464
+Q8_0,decision rows (options),lost,1,28715,'Based',0.8179611650485437
+Q8_0,decision rows (options),lost,2,34,'C',0.7723300970873787
+Q8_0,decision rows (options),lost,3,1249,'To',0.7713592233009708
+Q8_0,decision rows (options),lost,4,40,'I',0.762378640776699
+Q8_0,decision rows (options),lost,5,1986,'This',0.7587378640776699
+Q8_0,decision rows (options),lost,6,641,'In',0.7349514563106796
+Q8_0,decision rows (options),lost,7,8304,'Step',0.7050970873786407
+Q8_0,decision rows (options),lost,8,785,'The',0.6939320388349515
+Q8_0,decision rows (options),lost,9,20629,'Both',0.6825242718446602
+Q8_0,decision rows (options),lost,10,2132,'It',0.6788834951456311
+Q8_0,prompt rows (options),gained,1,320,' (',0.40405464071411157
+Q8_0,prompt rows (options),gained,2,220,' ',0.34134686862559693
+Q8_0,prompt rows (options),gained,3,11,"','",0.3075859485111773
+Q8_0,prompt rows (options),gained,4,198,'\n',0.2726802376407201
+Q8_0,prompt rows (options),gained,5,13,'.',0.24835417744554067
+Q8_0,prompt rows (options),gained,6,323,' and',0.2333410643877897
+Q8_0,prompt rows (options),gained,7,264,' a',0.2246168667820378
+Q8_0,prompt rows (options),gained,8,279,' the',0.21509874935326756
+Q8_0,prompt rows (options),gained,9,330,"' ""'",0.21307380778219837
+Q8_0,prompt rows (options),gained,10,25,':',0.20758178563570082
+Q8_0,prompt rows (options),lost,1,220,' ',0.3308296610824666
+Q8_0,prompt rows (options),lost,2,304,' in',0.2628261166913466
+Q8_0,prompt rows (options),lost,3,323,' and',0.2599715735074605
+Q8_0,prompt rows (options),lost,4,11,"','",0.22370400765969087
+Q8_0,prompt rows (options),lost,5,279,' the',0.18467705006749804
+Q8_0,prompt rows (options),lost,6,13,'.',0.1824796465124024
+Q8_0,prompt rows (options),lost,7,429,' that',0.1785754640119415
+Q8_0,prompt rows (options),lost,8,504,' from',0.17611044703335652
+Q8_0,prompt rows (options),lost,9,315,' of',0.1729645025661154
+Q8_0,prompt rows (options),lost,10,311,' to',0.15857879431232272
+GPTQ Int4,plain text,gained,1,11,"','",0.4436531210724759
+GPTQ Int4,plain text,gained,2,220,' ',0.4250104733975702
+GPTQ Int4,plain text,gained,3,323,' and',0.3332635106828655
+GPTQ Int4,plain text,gained,4,279,' the',0.3236279849183075
+GPTQ Int4,plain text,gained,5,364,""" '""",0.31503979891076667
+GPTQ Int4,plain text,gained,6,304,' in',0.31147884373690826
+GPTQ Int4,plain text,gained,7,481,' -',0.2951403435274403
+GPTQ Int4,plain text,gained,8,330,"' ""'",0.2798491830749895
+GPTQ Int4,plain text,gained,9,315,' of',0.2735651445328865
+GPTQ Int4,plain text,gained,10,508,' [',0.2727272727272727
+GPTQ Int4,plain text,lost,1,1154,"' ,'",0.40636782572266444
+GPTQ Int4,plain text,lost,2,220,' ',0.29472140762463345
+GPTQ Int4,plain text,lost,3,659,' .',0.2892752408881441
+GPTQ Int4,plain text,lost,4,9902,' ``',0.2658148303309594
+GPTQ Int4,plain text,lost,5,16448,' .\n',0.2488479262672811
+GPTQ Int4,plain text,lost,6,320,' (',0.24277335567658148
+GPTQ Int4,plain text,lost,7,6762,' .\n\n',0.22434017595307917
+GPTQ Int4,plain text,lost,8,323,' and',0.210305823209049
+GPTQ Int4,plain text,lost,9,448,' with',0.18810222036028487
+GPTQ Int4,plain text,lost,10,304,' in',0.18789275240888145
+GPTQ Int4,decision rows (og),gained,1,785,'The',0.6773049645390071
+GPTQ Int4,decision rows (og),gained,2,16,'1',0.5957446808510638
+GPTQ Int4,decision rows (og),gained,3,3862,'There',0.5329787234042553
+GPTQ Int4,decision rows (og),gained,4,1249,'To',0.5152482269503547
+GPTQ Int4,decision rows (og),gained,5,641,'In',0.48865248226950353
+GPTQ Int4,decision rows (og),gained,6,1,"'""'",0.47411347517730495
+GPTQ Int4,decision rows (og),gained,7,2679,'If',0.4684397163120567
+GPTQ Int4,decision rows (og),gained,8,32,'A',0.449290780141844
+GPTQ Int4,decision rows (og),gained,9,40,'I',0.43936170212765957
+GPTQ Int4,decision rows (og),gained,10,1986,'This',0.425886524822695
+GPTQ Int4,decision rows (og),lost,1,2132,'It',0.5400709219858156
+GPTQ Int4,decision rows (og),lost,2,40,'I',0.42304964539007095
+GPTQ Int4,decision rows (og),lost,3,9454,'Yes',0.38156028368794326
+GPTQ Int4,decision rows (og),lost,4,641,'In',0.3620567375886525
+GPTQ Int4,decision rows (og),lost,5,32,'A',0.35921985815602836
+GPTQ Int4,decision rows (og),lost,6,2610,'You',0.33297872340425533
+GPTQ Int4,decision rows (og),lost,7,1249,'To',0.32127659574468087
+GPTQ Int4,decision rows (og),lost,8,2121,'As',0.29609929078014185
+GPTQ Int4,decision rows (og),lost,9,1986,'This',0.29609929078014185
+GPTQ Int4,decision rows (og),lost,10,2753,'No',0.2950354609929078
+GPTQ Int4,answer rows (og),gained,1,220,' ',0.40049793470265377
+GPTQ Int4,answer rows (og),gained,2,11,"','",0.3973103981591505
+GPTQ Int4,answer rows (og),gained,3,13,'.',0.2977423187913767
+GPTQ Int4,answer rows (og),gained,4,320,' (',0.275505007638771
+GPTQ Int4,answer rows (og),gained,5,330,"' ""'",0.2378015428431317
+GPTQ Int4,answer rows (og),gained,6,279,' the',0.223184141534167
+GPTQ Int4,answer rows (og),gained,7,264,' a',0.21748807031441558
+GPTQ Int4,answer rows (og),gained,8,304,' in',0.21656387332842944
+GPTQ Int4,answer rows (og),gained,9,198,'\n',0.1993059092023614
+GPTQ Int4,answer rows (og),gained,10,323,' and',0.18180274995756238
+GPTQ Int4,answer rows (og),lost,1,13,'.',0.1812369150681831
+GPTQ Int4,answer rows (og),lost,2,11,"','",0.16531809351364604
+GPTQ Int4,answer rows (og),lost,3,220,' ',0.16486542560214262
+GPTQ Int4,answer rows (og),lost,4,311,' to',0.15462381410437767
+GPTQ Int4,answer rows (og),lost,5,1447,':\n\n',0.13889360417963373
+GPTQ Int4,answer rows (og),lost,6,264,' a',0.13287689318923404
+GPTQ Int4,answer rows (og),lost,7,382,'.\n\n',0.13031177502404798
+GPTQ Int4,answer rows (og),lost,8,323,' and',0.12559648427922065
+GPTQ Int4,answer rows (og),lost,9,304,' in',0.12512495520473793
+GPTQ Int4,answer rows (og),lost,10,476,' or',0.12359720100341387
+GPTQ Int4,prompt rows (og),gained,1,220,' ',0.41975426231069624
+GPTQ Int4,prompt rows (og),gained,2,11,"','",0.33304362320220976
+GPTQ Int4,prompt rows (og),gained,3,304,' in',0.26509667587389274
+GPTQ Int4,prompt rows (og),gained,4,320,' (',0.24451138203638442
+GPTQ Int4,prompt rows (og),gained,5,279,' the',0.2210924849985713
+GPTQ Int4,prompt rows (og),gained,6,198,'\n',0.2184374702352605
+GPTQ Int4,prompt rows (og),gained,7,323,' and',0.21316315839603772
+GPTQ Int4,prompt rows (og),gained,8,13,'.',0.21142489760929611
+GPTQ Int4,prompt rows (og),gained,9,264,' a',0.20330507667396894
+GPTQ Int4,prompt rows (og),gained,10,330,"' ""'",0.17376654919516143
+GPTQ Int4,prompt rows (og),lost,1,220,' ',0.19892370701971615
+GPTQ Int4,prompt rows (og),lost,2,323,' and',0.16688494142299268
+GPTQ Int4,prompt rows (og),lost,3,311,' to',0.16681350604819506
+GPTQ Int4,prompt rows (og),lost,4,11,"','",0.16312267835031907
+GPTQ Int4,prompt rows (og),lost,5,13,'.',0.14824030860081913
+GPTQ Int4,prompt rows (og),lost,6,264,' a',0.14543051719211353
+GPTQ Int4,prompt rows (og),lost,7,304,' in',0.14179921897323555
+GPTQ Int4,prompt rows (og),lost,8,320,' (',0.13778693208877035
+GPTQ Int4,prompt rows (og),lost,9,25,':',0.13650109534241356
+GPTQ Int4,prompt rows (og),lost,10,518,' at',0.13325078578912278
+GPTQ Int4,decision rows (options),gained,1,785,'The',0.9453883495145631
+GPTQ Int4,decision rows (options),gained,2,641,'In',0.845873786407767
+GPTQ Int4,decision rows (options),gained,3,16141,'Answer',0.8322815533980582
+GPTQ Int4,decision rows (options),gained,4,1249,'To',0.8058252427184466
+GPTQ Int4,decision rows (options),gained,5,28715,'Based',0.7990291262135922
+GPTQ Int4,decision rows (options),gained,6,5341,'Option',0.7305825242718447
+GPTQ Int4,decision rows (options),gained,7,1986,'This',0.6992718446601942
+GPTQ Int4,decision rows (options),gained,8,32,'A',0.6798543689320389
+GPTQ Int4,decision rows (options),gained,9,16,'1',0.6662621359223301
+GPTQ Int4,decision rows (options),gained,10,64,'a',0.6351941747572816
+GPTQ Int4,decision rows (options),lost,1,32,'A',0.29514563106796116
+GPTQ Int4,decision rows (options),lost,2,33,'B',0.2720873786407767
+GPTQ Int4,decision rows (options),lost,3,16,'1',0.26310679611650484
+GPTQ Int4,decision rows (options),lost,4,17,'2',0.262621359223301
+GPTQ Int4,decision rows (options),lost,5,7064,'BA',0.23883495145631067
+GPTQ Int4,decision rows (options),lost,6,4064,'None',0.21771844660194176
+GPTQ Int4,decision rows (options),lost,7,69769,'Explanation',0.21699029126213593
+GPTQ Int4,decision rows (options),lost,8,2132,'It',0.21432038834951456
+GPTQ Int4,decision rows (options),lost,9,15469,'AI',0.20218446601941747
+GPTQ Int4,decision rows (options),lost,10,36842,'Solution',0.1963592233009709
+GPTQ Int4,prompt rows (options),gained,1,220,' ',0.440902035646108
+GPTQ Int4,prompt rows (options),gained,2,11,"','",0.3064946804398375
+GPTQ Int4,prompt rows (options),gained,3,320,' (',0.28064619721325224
+GPTQ Int4,prompt rows (options),gained,4,279,' the',0.2663705078113385
+GPTQ Int4,prompt rows (options),gained,5,304,' in',0.25020665703258343
+GPTQ Int4,prompt rows (options),gained,6,13,'.',0.24732237902386517
+GPTQ Int4,prompt rows (options),gained,7,323,' and',0.24470868792111947
+GPTQ Int4,prompt rows (options),gained,8,198,'\n',0.24442620708521406
+GPTQ Int4,prompt rows (options),gained,9,481,' -',0.21684121008843138
+GPTQ Int4,prompt rows (options),gained,10,315,' of',0.2064013130898646
+GPTQ Int4,prompt rows (options),lost,1,220,' ',0.2357109299269118
+GPTQ Int4,prompt rows (options),lost,2,323,' and',0.23569308903201253
+GPTQ Int4,prompt rows (options),lost,3,11,"','",0.20635671085261637
+GPTQ Int4,prompt rows (options),lost,4,304,' in',0.18237260114300666
+GPTQ Int4,prompt rows (options),lost,5,448,' with',0.17723144992952847
+GPTQ Int4,prompt rows (options),lost,6,320,' (',0.17411821376960268
+GPTQ Int4,prompt rows (options),lost,7,13,'.',0.1689592216612252
+GPTQ Int4,prompt rows (options),lost,8,624,'.\n',0.16546537974344794
+GPTQ Int4,prompt rows (options),lost,9,198,'\n',0.1596314071113807
+GPTQ Int4,prompt rows (options),lost,10,25,':',0.15862339654957092
+GPTQ Int8,plain text,gained,1,11,"','",0.28068705488060325
+GPTQ Int8,plain text,gained,2,323,' and',0.24382069543359866
+GPTQ Int8,plain text,gained,3,304,' in',0.213657310431504
+GPTQ Int8,plain text,gained,4,220,' ',0.2077922077922078
+GPTQ Int8,plain text,gained,5,1154,"' ,'",0.19689987431922915
+GPTQ Int8,plain text,gained,6,279,' the',0.19375785504817764
+GPTQ Int8,plain text,gained,7,311,' to',0.1906158357771261
+GPTQ Int8,plain text,gained,8,315,' of',0.18537913699204023
+GPTQ Int8,plain text,gained,9,330,"' ""'",0.18077084206116464
+GPTQ Int8,plain text,gained,10,369,' for',0.17888563049853373
+GPTQ Int8,plain text,lost,1,220,' ',0.5155006284038542
+GPTQ Int8,plain text,lost,2,320,' (',0.375366568914956
+GPTQ Int8,plain text,lost,3,1154,"' ,'",0.37327188940092165
+GPTQ Int8,plain text,lost,4,659,' .',0.3447842480100545
+GPTQ Int8,plain text,lost,5,364,""" '""",0.29849183074989527
+GPTQ Int8,plain text,lost,6,279,' the',0.29786342689568496
+GPTQ Int8,plain text,lost,7,323,' and',0.2880184331797235
+GPTQ Int8,plain text,lost,8,264,' a',0.2790113112693758
+GPTQ Int8,plain text,lost,9,304,' in',0.2731462086300796
+GPTQ Int8,plain text,lost,10,481,' -',0.2576455802262254
+GPTQ Int8,decision rows (og),gained,1,1249,'To',0.5840425531914893
+GPTQ Int8,decision rows (og),gained,2,641,'In',0.4939716312056738
+GPTQ Int8,decision rows (og),gained,3,785,'The',0.4829787234042553
+GPTQ Int8,decision rows (og),gained,4,2121,'As',0.4819148936170213
+GPTQ Int8,decision rows (og),gained,5,1986,'This',0.4631205673758865
+GPTQ Int8,decision rows (og),gained,6,2610,'You',0.44964539007092197
+GPTQ Int8,decision rows (og),gained,7,32,'A',0.42092198581560286
+GPTQ Int8,decision rows (og),gained,8,2132,'It',0.3953900709219858
+GPTQ Int8,decision rows (og),gained,9,16,'1',0.3723404255319149
+GPTQ Int8,decision rows (og),gained,10,334,'**',0.3517730496453901
+GPTQ Int8,decision rows (og),lost,1,40,'I',0.6741134751773049
+GPTQ Int8,decision rows (og),lost,2,2132,'It',0.4443262411347518
+GPTQ Int8,decision rows (og),lost,3,32,'A',0.3982269503546099
+GPTQ Int8,decision rows (og),lost,4,38,'G',0.39609929078014183
+GPTQ Int8,decision rows (og),lost,5,785,'The',0.38368794326241135
+GPTQ Int8,decision rows (og),lost,6,3862,'There',0.3723404255319149
+GPTQ Int8,decision rows (og),lost,7,641,'In',0.36950354609929076
+GPTQ Int8,decision rows (og),lost,8,2679,'If',0.3620567375886525
+GPTQ Int8,decision rows (og),lost,9,45,'N',0.32907801418439714
+GPTQ Int8,decision rows (og),lost,10,50,'S',0.32695035460992905
+GPTQ Int8,answer rows (og),gained,1,11,"','",0.2996095739263283
+GPTQ Int8,answer rows (og),gained,2,13,'.',0.20000377223259586
+GPTQ Int8,answer rows (og),gained,3,304,' in',0.16671381957411494
+GPTQ Int8,answer rows (og),gained,4,320,' (',0.16420528489786682
+GPTQ Int8,answer rows (og),gained,5,264,' a',0.15392595107414322
+GPTQ Int8,answer rows (og),gained,6,311,' to',0.14824874101737112
+GPTQ Int8,answer rows (og),gained,7,330,"' ""'",0.14326939399083347
+GPTQ Int8,answer rows (og),gained,8,323,' and',0.13742243346724758
+GPTQ Int8,answer rows (og),gained,9,124635,'ẹ',0.1364039306663649
+GPTQ Int8,answer rows (og),gained,10,271,'\n\n',0.13527226088760633
+GPTQ Int8,answer rows (og),lost,1,220,' ',0.4435202474584583
+GPTQ Int8,answer rows (og),lost,2,13,'.',0.27480714460853656
+GPTQ Int8,answer rows (og),lost,3,11,"','",0.24091363473471775
+GPTQ Int8,answer rows (og),lost,4,264,' a',0.18889454723778268
+GPTQ Int8,answer rows (og),lost,5,304,' in',0.1759746505969558
+GPTQ Int8,answer rows (og),lost,6,279,' the',0.1753333710556593
+GPTQ Int8,answer rows (og),lost,7,389,' on',0.16984477262868028
+GPTQ Int8,answer rows (og),lost,8,323,' and',0.16565759444727363
+GPTQ Int8,answer rows (og),lost,9,320,' (',0.15777362832192232
+GPTQ Int8,answer rows (og),lost,10,1683,' �',0.1423074746788887
+GPTQ Int8,prompt rows (og),gained,1,11,"','",0.26087008286503477
+GPTQ Int8,prompt rows (og),gained,2,304,' in',0.21381798266501573
+GPTQ Int8,prompt rows (og),gained,3,13,'.',0.18268406514906183
+GPTQ Int8,prompt rows (og),gained,4,198,'\n',0.17682636441565863
+GPTQ Int8,prompt rows (og),gained,5,323,' and',0.16808743689875227
+GPTQ Int8,prompt rows (og),gained,6,4102,'\xa0',0.16752785979617107
+GPTQ Int8,prompt rows (og),gained,7,220,' ',0.16578959900942947
+GPTQ Int8,prompt rows (og),gained,8,320,' (',0.1595628155062387
+GPTQ Int8,prompt rows (og),gained,9,311,' to',0.1580269549480903
+GPTQ Int8,prompt rows (og),gained,10,271,'\n\n',0.14831174397561672
+GPTQ Int8,prompt rows (og),lost,1,220,' ',0.4625797695018573
+GPTQ Int8,prompt rows (og),lost,2,11,"','",0.22389037051147728
+GPTQ Int8,prompt rows (og),lost,3,320,' (',0.22353319363748927
+GPTQ Int8,prompt rows (og),lost,4,323,' and',0.21475854843318412
+GPTQ Int8,prompt rows (og),lost,5,389,' on',0.2129250404800457
+GPTQ Int8,prompt rows (og),lost,6,264,' a',0.20220973426040575
+GPTQ Int8,prompt rows (og),lost,7,279,' the',0.19685208115058578
+GPTQ Int8,prompt rows (og),lost,8,304,' in',0.19663777502619298
+GPTQ Int8,prompt rows (og),lost,9,13,'.',0.16882560243832745
+GPTQ Int8,prompt rows (og),lost,10,518,' at',0.1629798076007239
+GPTQ Int8,decision rows (options),gained,1,16141,'Answer',0.5677184466019417
+GPTQ Int8,decision rows (options),gained,2,785,'The',0.5058252427184466
+GPTQ Int8,decision rows (options),gained,3,1249,'To',0.5009708737864078
+GPTQ Int8,decision rows (options),gained,4,1654,'We',0.4774271844660194
+GPTQ Int8,decision rows (options),gained,5,20629,'Both',0.4754854368932039
+GPTQ Int8,decision rows (options),gained,6,45,'N',0.4638349514563107
+GPTQ Int8,decision rows (options),gained,7,33,'B',0.4577669902912621
+GPTQ Int8,decision rows (options),gained,8,9217,'answer',0.4553398058252427
+GPTQ Int8,decision rows (options),gained,9,641,'In',0.44781553398058255
+GPTQ Int8,decision rows (options),gained,10,2610,'You',0.4470873786407767
+GPTQ Int8,decision rows (options),lost,1,16,'1',0.7677184466019418
+GPTQ Int8,decision rows (options),lost,2,5341,'Option',0.6837378640776699
+GPTQ Int8,decision rows (options),lost,3,2679,'If',0.6087378640776699
+GPTQ Int8,decision rows (options),lost,4,32,'A',0.6058252427184466
+GPTQ Int8,decision rows (options),lost,5,5800,'Part',0.5885922330097088
+GPTQ Int8,decision rows (options),lost,6,3966,'One',0.537621359223301
+GPTQ Int8,decision rows (options),lost,7,1986,'This',0.5342233009708738
+GPTQ Int8,decision rows (options),lost,8,8304,'Step',0.5247572815533981
+GPTQ Int8,decision rows (options),lost,9,2461,'For',0.5080097087378641
+GPTQ Int8,decision rows (options),lost,10,2623,'Not',0.5012135922330098
+GPTQ Int8,prompt rows (options),gained,1,11,"','",0.2630342604651716
+GPTQ Int8,prompt rows (options),gained,2,198,'\n',0.24416156714420795
+GPTQ Int8,prompt rows (options),gained,3,13,'.',0.22226781562029818
+GPTQ Int8,prompt rows (options),gained,4,220,' ',0.20933316681831426
+GPTQ Int8,prompt rows (options),gained,5,323,' and',0.20040974588618699
+GPTQ Int8,prompt rows (options),gained,6,320,' (',0.1871599079409823
+GPTQ Int8,prompt rows (options),gained,7,304,' in',0.1850933376151481
+GPTQ Int8,prompt rows (options),gained,8,315,' of',0.16516208453016004
+GPTQ Int8,prompt rows (options),gained,9,264,' a',0.1560275463417245
+GPTQ Int8,prompt rows (options),gained,10,330,"' ""'",0.1505622855375759
+GPTQ Int8,prompt rows (options),lost,1,220,' ',0.466691049223029
+GPTQ Int8,prompt rows (options),lost,2,323,' and',0.27849042241292155
+GPTQ Int8,prompt rows (options),lost,3,320,' (',0.2639828013773171
+GPTQ Int8,prompt rows (options),lost,4,279,' the',0.2567869737679375
+GPTQ Int8,prompt rows (options),lost,5,304,' in',0.25267762097613483
+GPTQ Int8,prompt rows (options),lost,6,11,"','",0.24841364709520497
+GPTQ Int8,prompt rows (options),lost,7,389,' on',0.20357650473081063
+GPTQ Int8,prompt rows (options),lost,8,504,' from',0.19823315670847383
+GPTQ Int8,prompt rows (options),lost,9,264,' a',0.19423084928606685
+GPTQ Int8,prompt rows (options),lost,10,13,'.',0.19029990544325703

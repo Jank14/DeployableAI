@@ -1,0 +1,121 @@
+variant,region,direction,rows,top20_share
+AWQ Int4,plain text,gained,9548,0.10820276497695852
+AWQ Int4,plain text,lost,9548,0.07070590699622957
+AWQ Int4,decision rows (og),gained,2820,0.13611347517730496
+AWQ Int4,decision rows (og),lost,2820,0.15059574468085107
+AWQ Int4,answer rows (og),gained,53019,0.07051245779814784
+AWQ Int4,answer rows (og),lost,53019,0.05779965672683378
+AWQ Int4,prompt rows (og),gained,83992,0.08468520811505857
+AWQ Int4,prompt rows (og),lost,83992,0.04982903133631775
+AWQ Int4,decision rows (options),gained,4120,0.1594368932038835
+AWQ Int4,decision rows (options),lost,4120,0.2699368932038835
+AWQ Int4,prompt rows (options),gained,336306,0.09257586840555922
+AWQ Int4,prompt rows (options),lost,336306,0.06127086641332596
+full bf16,plain text,gained,9548,0.0815123586091328
+full bf16,plain text,lost,9548,0.08955173858399665
+full bf16,decision rows (og),gained,2820,0.13431914893617022
+full bf16,decision rows (og),lost,2820,0.1402482269503546
+full bf16,answer rows (og),gained,53019,0.05882004564401441
+full bf16,answer rows (og),lost,53019,0.06411060185971067
+full bf16,prompt rows (og),gained,83992,0.0657412610724831
+full bf16,prompt rows (og),lost,83992,0.06082698352224021
+full bf16,decision rows (options),gained,4120,0.19408252427184466
+full bf16,decision rows (options),lost,4120,0.1611019417475728
+full bf16,prompt rows (options),gained,336306,0.07717168293161585
+full bf16,prompt rows (options),lost,336306,0.06818587833699072
+Q2_K,plain text,gained,9548,0.1408462505236699
+Q2_K,plain text,lost,9548,0.049794721407624636
+Q2_K,decision rows (og),gained,2820,0.17702127659574468
+Q2_K,decision rows (og),lost,2820,0.12973758865248228
+Q2_K,answer rows (og),gained,53019,0.089311756162885
+Q2_K,answer rows (og),lost,53019,0.04751843678681227
+Q2_K,prompt rows (og),gained,83992,0.1065803886084389
+Q2_K,prompt rows (og),lost,83992,0.03715568149347557
+Q2_K,decision rows (options),gained,4120,0.24231067961165048
+Q2_K,decision rows (options),lost,4120,0.11172330097087378
+Q2_K,prompt rows (options),gained,336306,0.12031340505373082
+Q2_K,prompt rows (options),lost,336306,0.03885574447080932
+Q3_K_M,plain text,gained,9548,0.09832844574780059
+Q3_K_M,plain text,lost,9548,0.07814830330959363
+Q3_K_M,decision rows (og),gained,2820,0.11932624113475178
+Q3_K_M,decision rows (og),lost,2820,0.1685177304964539
+Q3_K_M,answer rows (og),gained,53019,0.07256530677681586
+Q3_K_M,answer rows (og),lost,53019,0.05849035251513608
+Q3_K_M,prompt rows (og),gained,83992,0.07985974854748071
+Q3_K_M,prompt rows (og),lost,83992,0.053689160872464045
+Q3_K_M,decision rows (options),gained,4120,0.25851941747572815
+Q3_K_M,decision rows (options),lost,4120,0.18550970873786407
+Q3_K_M,prompt rows (options),gained,336306,0.08377192199960751
+Q3_K_M,prompt rows (options),lost,336306,0.06726861846056865
+Q4_K_M,plain text,gained,9548,0.11314201927105152
+Q4_K_M,plain text,lost,9548,0.07106828655215752
+Q4_K_M,decision rows (og),gained,2820,0.1560141843971631
+Q4_K_M,decision rows (og),lost,2820,0.14232624113475179
+Q4_K_M,answer rows (og),gained,53019,0.06821743148682548
+Q4_K_M,answer rows (og),lost,53019,0.06252136026707407
+Q4_K_M,prompt rows (og),gained,83992,0.08175469092294504
+Q4_K_M,prompt rows (og),lost,83992,0.05253024097533098
+Q4_K_M,decision rows (options),gained,4120,0.2709466019417476
+Q4_K_M,decision rows (options),lost,4120,0.12481067961165049
+Q4_K_M,prompt rows (options),gained,336306,0.09220846490993322
+Q4_K_M,prompt rows (options),lost,336306,0.06221839634142715
+Q5_K_M,plain text,gained,9548,0.10679095098449937
+Q5_K_M,plain text,lost,9548,0.07794721407624633
+Q5_K_M,decision rows (og),gained,2820,0.13787943262411348
+Q5_K_M,decision rows (og),lost,2820,0.16880851063829788
+Q5_K_M,answer rows (og),gained,53019,0.06516871310284993
+Q5_K_M,answer rows (og),lost,53019,0.06081404779418699
+Q5_K_M,prompt rows (og),gained,83992,0.07580817220687684
+Q5_K_M,prompt rows (og),lost,83992,0.05747833126964473
+Q5_K_M,decision rows (options),gained,4120,0.19878155339805825
+Q5_K_M,decision rows (options),lost,4120,0.17705825242718445
+Q5_K_M,prompt rows (options),gained,336306,0.08137666292007874
+Q5_K_M,prompt rows (options),lost,336306,0.07322557432814163
+Q6_K,plain text,gained,9548,0.11527859237536657
+Q6_K,plain text,lost,9548,0.0822077922077922
+Q6_K,decision rows (og),gained,2820,0.1371631205673759
+Q6_K,decision rows (og),lost,2820,0.1610921985815603
+Q6_K,answer rows (og),gained,53019,0.05766649691619985
+Q6_K,answer rows (og),lost,53019,0.06771685622135461
+Q6_K,prompt rows (og),gained,83992,0.0776633488903705
+Q6_K,prompt rows (og),lost,83992,0.05951090580055243
+Q6_K,decision rows (options),gained,4120,0.18209223300970873
+Q6_K,decision rows (options),lost,4120,0.2163640776699029
+Q6_K,prompt rows (options),gained,336306,0.08883350282183487
+Q6_K,prompt rows (options),lost,336306,0.07052089466140955
+Q8_0,plain text,gained,9548,0.1058232090490155
+Q8_0,plain text,lost,9548,0.07711353162966066
+Q8_0,decision rows (og),gained,2820,0.12274468085106383
+Q8_0,decision rows (og),lost,2820,0.15629078014184397
+Q8_0,answer rows (og),gained,53019,0.059827986193628696
+Q8_0,answer rows (og),lost,53019,0.06478847205718705
+Q8_0,prompt rows (og),gained,83992,0.07498761786836841
+Q8_0,prompt rows (og),lost,83992,0.05906133917515954
+Q8_0,decision rows (options),gained,4120,0.14599029126213592
+Q8_0,decision rows (options),lost,4120,0.2626456310679612
+Q8_0,prompt rows (options),gained,336306,0.08309164867709765
+Q8_0,prompt rows (options),lost,336306,0.0697786539639495
+GPTQ Int4,plain text,gained,9548,0.10826141600335148
+GPTQ Int4,plain text,lost,9548,0.08150397989107666
+GPTQ Int4,decision rows (og),gained,2820,0.16877304964539008
+GPTQ Int4,decision rows (og),lost,2820,0.12174468085106382
+GPTQ Int4,answer rows (og),gained,53019,0.08107697240611857
+GPTQ Int4,answer rows (og),lost,53019,0.04967313604556857
+GPTQ Int4,prompt rows (og),gained,83992,0.07924730926754929
+GPTQ Int4,prompt rows (og),lost,83992,0.05301552528812268
+GPTQ Int4,decision rows (options),gained,4120,0.26978155339805826
+GPTQ Int4,decision rows (options),lost,4120,0.08294660194174758
+GPTQ Int4,prompt rows (options),gained,336306,0.0849073165509982
+GPTQ Int4,prompt rows (options),lost,336306,0.06537605632965217
+GPTQ Int8,plain text,gained,9548,0.07118139924591538
+GPTQ Int8,plain text,lost,9548,0.1030121491411814
+GPTQ Int8,decision rows (og),gained,2820,0.1488014184397163
+GPTQ Int8,decision rows (og),lost,2820,0.1347304964539007
+GPTQ Int8,answer rows (og),gained,53019,0.055798864557988645
+GPTQ Int8,answer rows (og),lost,53019,0.06825024991040947
+GPTQ Int8,prompt rows (og),gained,83992,0.05818697018763692
+GPTQ Int8,prompt rows (og),lost,83992,0.07145323364129917
+GPTQ Int8,decision rows (options),gained,4120,0.1744611650485437
+GPTQ Int8,decision rows (options),lost,4120,0.21427184466019417
+GPTQ Int8,prompt rows (options),gained,336306,0.0663506449483506
+GPTQ Int8,prompt rows (options),lost,336306,0.08170957401889946

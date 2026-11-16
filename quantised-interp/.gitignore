@@ -1,0 +1,11 @@
+# big or private things never go to GitHub (results with .pt files live on Hugging Face)
+*.pt
+*.tar.gz
+*.zip
+*.gguf
+*.safetensors
+her_data/
+repo_build/
+__pycache__/
+.ipynb_checkpoints/
+.env

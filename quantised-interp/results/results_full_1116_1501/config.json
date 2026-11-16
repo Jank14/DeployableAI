@@ -1,0 +1,13 @@
+{
+ "started": "2026-11-16 15:02",
+ "MODEL_ID": "Qwen/Qwen2.5-3B-Instruct",
+ "GGUF_REPO": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+ "GGUF_FILE": "qwen2.5-3b-instruct-q4_k_m.gguf",
+ "N_NOISE_SEEDS": "20",
+ "RUN_ABLATION": "0",
+ "RUN_DIAL": "0",
+ "RUN_JLENS": "0",
+ "RUN_NOISE": "1",
+ "RUN_SWEEP": "0",
+ "SYSTEM_PROMPT": "none"
+}
