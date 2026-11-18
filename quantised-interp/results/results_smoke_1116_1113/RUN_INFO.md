@@ -33,4 +33,4 @@ REPRODUCTION vs her stored full-model scores: n=96 | Spearman 0.982 | same prefe
 - syc_capability/equal_confidence_regression.csv (307 KB)
 - syc_capability_log.txt (55 KB)
 
-Full folder (incl. big files): Hugging Face `veerlosar/quantised-interp` -> `causal_runs/results_smoke_1116_1113/`
+Full folder (incl. big files): Hugging Face `jank14/quantised-interp-causal` -> `causal_runs/results_smoke_1116_1113/`

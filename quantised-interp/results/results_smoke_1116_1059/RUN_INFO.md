@@ -50,4 +50,4 @@ quant: bend layer (push margin > 1 nat below rest) = 22
 - syc_capability/equal_confidence_regression.csv (307 KB)
 - syc_capability_log.txt (55 KB)
 
-Full folder (incl. big files): Hugging Face `veerlosar/quantised-interp` -> `causal_runs/results_smoke_1116_1059/`
+Full folder (incl. big files): Hugging Face `jank14/quantised-interp-causal` -> `causal_runs/results_smoke_1116_1059/`

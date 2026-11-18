@@ -10,7 +10,7 @@
 #   SKIP_HF=1 / SKIP_GH=1         do only one of the two
 set -eo pipefail
 cd "$(dirname "$0")"
-[ -f "$HOME/qenv/bin/activate" ] && source "$HOME/qenv/bin/activate"
+for v in "${QENV:-}" /workspace/qenv "$HOME/qenv"; do [ -n "$v" ] && [ -f "$v/bin/activate" ] && { source "$v/bin/activate"; break; }; done
 python -c "import huggingface_hub" 2>/dev/null || pip install -q huggingface_hub
 
 for t in results_*.tar.gz uploaded_runs/*.tar.gz; do   # unpack a run ONLY if its folder is not here yet

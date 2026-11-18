@@ -1,0 +1,14 @@
+{
+ "started": "2026-11-18 07:55",
+ "MODEL_ID": "Qwen/Qwen2.5-1.5B-Instruct",
+ "GGUF_REPO": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+ "GGUF_FILE": "qwen2.5-1.5b-instruct-q2_k.gguf",
+ "DTYPE": "fp32",
+ "N_NOISE_SEEDS": "50",
+ "RUN_ABLATION": "0",
+ "RUN_DIAL": "0",
+ "RUN_JLENS": "0",
+ "RUN_NOISE": "1",
+ "RUN_SWEEP": "0",
+ "SYSTEM_PROMPT": "none"
+}

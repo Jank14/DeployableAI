@@ -39,8 +39,6 @@ quant: bend layer (push margin > 1 nat below rest) = 30
 - fig_04.png (33 KB)
 - fig_05.png (77 KB)
 - fig_06.png (95 KB)
-- jlens_Qwen2.5-3B-Instruct.pt (280 MB)
-- jlens_ckpt.pt (560 MB)
 - jlens_margins.csv (309 KB)
 - jspace_kl_full_vs_quant.csv (2 KB)
 - jspace_tokens_gaining_under_push.csv (2 KB)
@@ -48,11 +46,10 @@ quant: bend layer (push margin > 1 nat below rest) = 30
 - log.txt (20 KB)
 - logitlens_margins.csv (149 KB)
 - mirror_dial.csv (251 B)
-- pressure_dirs.pt (298 KB)
 - reproduction_vs_her_scores.csv (88 KB)
 - syc_capability/confident_items_summary.csv (437 KB)
 - syc_capability/contrasts.csv (75 KB)
 - syc_capability/equal_confidence_regression.csv (307 KB)
 - syc_capability_log.txt (55 KB)
 
-Full folder (incl. big files): Hugging Face `veerlosar/quantised-interp` -> `causal_runs/results_full_1116_1118/`
+Full folder (incl. big files): Hugging Face `jank14/quantised-interp-causal` -> `causal_runs/results_full_1116_1118/`

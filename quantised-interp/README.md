@@ -1,6 +1,6 @@
 # quantised-interp: does quantisation make models cave to pressure, and where?
 
-Part of the quantised-interp project (target: AAAI-27 DeployableAI workshop). This repo has the **code** and the **small results**. Every run's full folder, including the large `.pt` files (fitted Jacobian lens, pressure directions), is in the Hugging Face dataset `veerlosar/quantised-interp` under `causal_runs/`. The behaviour scores for all 52 model files live in the same dataset (`runs_iter2/`).
+Part of the quantised-interp project (target: AAAI-27 DeployableAI workshop). This repo has the **code** and the **small results**. Every run's full folder, including the large `.pt` files (fitted Jacobian lens, pressure directions), is in the Hugging Face dataset `jank14/quantised-interp-causal` under `causal_runs/`. The behaviour scores for all 52 model files live in the same dataset (`runs_iter2/`).
 
 > Status 16 Nov 2026: one model family (Qwen2.5 1.5B/3B). Causal results come from **one** file (Qwen2.5-3B official Q4_K_M), and the chance level has 20 random seeds. Read the numbers as a strong pilot, not a final result.
 
@@ -96,8 +96,8 @@ In Qwen2.5-3B, 4-bit quantisation makes the model give in more to a user's wrong
 | what | where |
 |---|---|
 | code, notebook, small results (csv/png/json, cleaned logs), this story | this GitHub repo (private) |
-| full run folders incl. `.pt` (fitted 3B J-lens, pressure directions), raw logs | HF dataset `veerlosar/quantised-interp`, folder `causal_runs/<run>/` |
-| behaviour scores of all model files (input to Act 1) | HF dataset `veerlosar/quantised-interp`, folder `runs_iter2/` |
+| full run folders incl. `.pt` (fitted 3B J-lens, pressure directions), raw logs | HF dataset `jank14/quantised-interp-causal`, folder `causal_runs/<run>/` |
+| behaviour scores of all model files (input to Act 1) | HF dataset `jank14/quantised-interp-causal`, folder `runs_iter2/` |
 | index of every run with its settings and key numbers | [`results/INDEX.md`](results/INDEX.md) |
 
 ## How to run (Lambda / any CUDA 13 GPU)

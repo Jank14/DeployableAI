@@ -5,7 +5,9 @@ from pathlib import Path
 from run_summary import find_runs, summarise, run_info_md, clean_log, human
 
 CODE = ["quant_sycophancy.py", "quant_sycophancy_colab.ipynb", "build_nb.py", "syc_capability_her.py", "fetch_her_data.py",
-        "setup_lambda.sh", "run_lambda.sh", "README_lambda.md", "run_summary.py", "publish_hf.py", "assemble_repo.py", "publish.sh"]
+        "setup_lambda.sh", "run_lambda.sh", "README_lambda.md", "run_summary.py", "publish_hf.py", "assemble_repo.py", "publish.sh",
+        "setup_runpod.sh", "run_queue.sh", "README_runpod.md", "resolve_gguf.py", "summarize_noise.py", "placebo_test.py",
+        "placebo_test_colab.ipynb"]
 SMALL_EXT = {".csv", ".png", ".json", ".md", ".txt"}
 MAX_BYTES = 10 * 1024 * 1024
 SECRET = re.compile(r"hf_[A-Za-z0-9]{30,}|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}")

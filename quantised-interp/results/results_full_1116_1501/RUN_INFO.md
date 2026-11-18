@@ -47,4 +47,4 @@ real file extra sway +4.23 vs random error of the same size: mean +0.10, range [
 - syc_capability/equal_confidence_regression.csv (307 KB)
 - syc_capability_log.txt (55 KB)
 
-Full folder (incl. big files): Hugging Face `veerlosar/quantised-interp` -> `causal_runs/results_full_1116_1501/`
+Full folder (incl. big files): Hugging Face `jank14/quantised-interp-causal` -> `causal_runs/results_full_1116_1501/`

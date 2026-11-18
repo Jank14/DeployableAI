@@ -17,7 +17,8 @@
 #     GGUF_FILE=qwen2.5-3b-instruct-q4_k_m.gguf RUN_ATTRIBUTION=1 bash run_lambda.sh
 set -eo pipefail
 cd "$(dirname "$0")"
-source "$HOME/qenv/bin/activate"
+QENV="${QENV:-$([ -d /workspace/qenv ] && echo /workspace/qenv || echo $HOME/qenv)}"
+source "$QENV/bin/activate"
 
 # HF token: only needed for private repos (her dataset). Typed here, never saved in a file.
 if [ -z "${HF_TOKEN:-}" ]; then
@@ -45,15 +46,16 @@ if [ -d her_data ] && [ -n "${HF_TOKEN:-}" ] && [ -z "$(find her_data -name '*pr
     2>&1 | tail -5 | tee -a "$OUT/fetch_log.txt" || echo "!! could not fetch her response files"
 fi
 # Step B: sycophancy vs capability on HER stored scores (CPU, a minute or two, no model runs)
-if [ -d her_data ]; then
+if [ -d her_data ] && [ "${SKIP_SYC:-0}" != "1" ]; then
   export HER_DATA="${HER_DATA:-her_data}"
   python -u syc_capability_her.py --data "$HER_DATA" --out "$OUT/syc_capability" 2>&1 | tee "$OUT/syc_capability_log.txt" \
     || echo "!! analysis stopped (see $OUT/syc_capability_log.txt)"
-else
+elif [ ! -d her_data ]; then
   echo "No her_data folder: the GPU part will use the built-in toy questions (pipeline test only)."
 fi
+[ -d her_data ] && export HER_DATA="${HER_DATA:-her_data}"
 # Step C: weight reading + causal tests + J-lens on the GPU (uses her prompts if HER_DATA is set)
 python -u quant_sycophancy.py 2>&1 | tee "$OUT/log.txt" || echo "!! The script stopped with an error: see the end of $OUT/log.txt (results so far are kept)"
 tar czf "$OUT.tar.gz" "$OUT"
-echo "DONE -> $OUT.tar.gz   Copy it to your laptop with:  scp ubuntu@<instance-ip>:$(pwd)/$OUT.tar.gz ."
-echo "Then TERMINATE the instance in the Lambda dashboard (billing continues until you do)."
+echo "DONE -> $OUT.tar.gz   (download it from the Jupyter file browser, or run publish.sh)"
+echo "When all runs are done: stop/terminate the GPU machine (billing continues until you do)."
