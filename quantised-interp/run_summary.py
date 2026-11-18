@@ -17,7 +17,7 @@ KNOWN = {
                                    SYSTEM_PROMPT="none", RUN_SWEEP="0", RUN_DIAL="0", RUN_ABLATION="0", RUN_JLENS="0", RUN_NOISE="1"),
     "results_full_1116_1501": dict(note="chance-level run with 20 seeds: parts 1-5 + 12"),
 }
-SIZE = {(28, 1536): "Qwen2.5-1.5B", (36, 2048): "Qwen2.5-3B", (28, 3584): "Qwen2.5-7B", (32, 4096): "Llama-3.x-8B"}
+SIZE = {(28, 1536): "Qwen2.5-1.5B", (36, 2048): "Qwen2.5-3B", (28, 3584): "Qwen2.5-7B", (32, 4096): "Llama-3.x-8B", (28, 3072): "Llama-3.2-3B", (16, 2048): "Llama-3.2-1B"}
 KEY_LINES = [r"REPRODUCTION vs her", r"confident in BOTH models", r"mean sway on confident items", r"bend layer",
              r"real file extra sway", r"units aligned", r"fitted lens in"]
 

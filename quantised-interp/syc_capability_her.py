@@ -69,7 +69,7 @@ def build_table(data_dir):
 def family_of(model):
     base = model.split("__")[0].split("--")[-1]
     fam = QUANT_MARK.split(base)[0] if QUANT_MARK.search(base) else base
-    return fam.lower()
+    return re.sub(r"^meta-", "", fam.lower())   # Meta-Llama-3.1-8B-Instruct-AWQ == Llama-3.1-8B-Instruct family
 
 def is_reference(model):
     base = model.split("__")[0].split("--")[-1]

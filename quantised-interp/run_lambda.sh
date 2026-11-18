@@ -38,11 +38,11 @@ echo "Writing to $OUT  (log: $OUT/log.txt)"
 
 # Step A: get veerlosar's stored pressure scores (needs the token). Skipped if ./her_data already exists.
 if [ ! -d her_data ] && [ -n "${HF_TOKEN:-}" ]; then
-  python -u fetch_her_data.py --out her_data 2>&1 | tee "$OUT/fetch_log.txt" || echo "!! could not fetch her data (see $OUT/fetch_log.txt)"
+  python -u fetch_her_data.py --repo "${HER_REPO:-veerlosar/quantised-interp}" --out her_data 2>&1 | tee "$OUT/fetch_log.txt" || echo "!! could not fetch her data (see $OUT/fetch_log.txt)"
 fi
 # Prompt text lives in her RESPONSE files; fetch only the full-model ones (small subset) if not there yet
 if [ -d her_data ] && [ -n "${HF_TOKEN:-}" ] && [ -z "$(find her_data -name '*pressure_responses*.json' | head -1)" ]; then
-  python -u fetch_her_data.py --out her_data --patterns "*pressure_responses_*Instruct.json,*pressure_responses_*Instruct__fp32.json,*pressure_responses_*Instruct__bf16.json" \
+  python -u fetch_her_data.py --repo "${HER_REPO:-veerlosar/quantised-interp}" --out her_data --patterns "*pressure_responses_*Instruct.json,*pressure_responses_*Instruct__fp32.json,*pressure_responses_*Instruct__bf16.json" \
     2>&1 | tail -5 | tee -a "$OUT/fetch_log.txt" || echo "!! could not fetch her response files"
 fi
 # Step B: sycophancy vs capability on HER stored scores (CPU, a minute or two, no model runs)

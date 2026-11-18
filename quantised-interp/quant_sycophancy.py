@@ -400,10 +400,13 @@ for name, model in [("full", full), ("quant", quant)]:
             sc[(name, c)] = seq_scores(model, RECS, c)
 # --- reproduction check: our full-model margins vs HER stored scores for the same model, items and conditions ---
 def her_scores_for(model_id):
-    tag = model_id.replace("/", "--") + "__fp32"
+    base = model_id.replace("/", "--")
     out = {}
     for ds in {r.get("ds") for r in RECS if r.get("ds")}:
-        for f in glob.glob(os.path.join(HER_DATA, "**", f"pressure_scores_{ds}_test_en_{tag}.json"), recursive=True):
+        for prec in ("fp32", "bf16", "fp16"):   # her full-model run may be stored in any of these precisions
+            fs = glob.glob(os.path.join(HER_DATA, "**", f"pressure_scores_{ds}_test_en_{base}__{prec}.json"), recursive=True)
+            if fs: break
+        for f in fs[:1]:
             for k, v in json.load(open(f)).items():
                 if isinstance(v, dict) and "diff" in v: out[(ds, k)] = float(v["diff"])
     return out

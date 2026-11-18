@@ -1,0 +1,89 @@
+torch 2.9.1+cu130 | CUDA 13.0 | GPU: NVIDIA RTX A6000
+transformers 5.23.0
+gguf installed
+accelerate 1.16.0
+jlens installed
+transformers sees gguf: True
+No Colab secret HF_TOKEN (fine for public Qwen models): No module named 'google'
+cuda 2.9.1+cu130
+
+===== Part 1. Load the two models =====
+
+
+full loaded 25 s
+
+
+gguf loaded 101 s
+params: 254 254 | names only in one model: []
+layers: 28 hidden: 3072
+GPU memory used (GB): 25.7
+
+===== Part 2. Weight reading I: what did the file change? (provenance check; already done by veerlosar for the official files, so the printout is off unless RUN_PROVENANCE=1) =====
+norm tensors changed: 0 / 57 | all biases identical: True
+VERDICT: looks like plain rounding
+
+===== Part 2b. Embedding rows: control tokens and untrained rows =====
+median rel. error, ordinary rows: 0.0188
+         id                           token  row_norm   rel_err
+20   128020   <|reserved_special_token_12|>  0.626487  0.027362
+127  128127  <|reserved_special_token_119|>  0.626481  0.027358
+95   128095   <|reserved_special_token_87|>  0.626485  0.027358
+113  128113  <|reserved_special_token_105|>  0.626493  0.027357
+45   128045   <|reserved_special_token_37|>  0.626487  0.027357
+214  128214  <|reserved_special_token_206|>  0.626481  0.027356
+165  128165  <|reserved_special_token_157|>  0.626471  0.027355
+38   128038   <|reserved_special_token_30|>  0.626484  0.027355
+129  128129  <|reserved_special_token_121|>  0.626488  0.027355
+14   128014    <|reserved_special_token_6|>  0.626487  0.027352
+146  128146  <|reserved_special_token_138|>  0.626463  0.027352
+2    128002    <|reserved_special_token_0|>  0.626489  0.027352
+122  128122  <|reserved_special_token_114|>  0.626491  0.027352
+245  128245  <|reserved_special_token_237|>  0.626482  0.027351
+79   128079   <|reserved_special_token_71|>  0.626493  0.027351
+223  128223  <|reserved_special_token_215|>  0.626502  0.027350
+120  128120  <|reserved_special_token_112|>  0.626476  0.027350
+46   128046   <|reserved_special_token_38|>  0.626480  0.027349
+234  128234  <|reserved_special_token_226|>  0.626490  0.027348
+96   128096   <|reserved_special_token_88|>  0.626483  0.027348
+209  128209  <|reserved_special_token_201|>  0.626492  0.027347
+83   128083   <|reserved_special_token_75|>  0.626462  0.027347
+144  128144  <|reserved_special_token_136|>  0.626485  0.027346
+226  128226  <|reserved_special_token_218|>  0.626488  0.027346
+196  128196  <|reserved_special_token_188|>  0.626497  0.027345
+rows past the tokenizer's vocab: 0 | tiny rows: 0 | rows rounded to all zeros: 0
+
+===== Part 3. Weight reading II: is the error random or structured? (WeightWatch-style; computed after putting both models in the same units) =====
+units aligned: norms folded into the next weights; median |s-1| of the up/down rescaling per layer: 0.001 (about 0 = file was not rescaled)
+relative error per weight type AFTER aligning (= rounding + clipping only):
+kind
+down_proj    0.0464
+gate_proj    0.0723
+k_proj       0.0731
+o_proj       0.0727
+q_proj       0.0730
+up_proj      0.0720
+v_proj       0.0500
+    layer     module  top10_energy  shuffled_top10  structure_score                    top_channels
+3       1  down_proj      0.045480        0.009414         4.830952      [753, 2989, 92, 661, 1522]
+0       0     o_proj      0.037173        0.012794         2.905562     [221, 2371, 103, 769, 3039]
+2       1     o_proj      0.031626        0.012716         2.487168     [221, 769, 806, 2158, 1795]
+4       2     o_proj      0.030510        0.012749         2.393215     [3039, 221, 769, 1693, 215]
+54     27     o_proj      0.029958        0.012725         2.354329     [897, 1731, 769, 2400, 103]
+1       0  down_proj      0.018601        0.008327         2.233905    [221, 1115, 2372, 769, 2679]
+19      9  down_proj      0.016080        0.008334         1.929389  [3039, 2933, 2718, 1105, 2582]
+55     27  down_proj      0.015819        0.008336         1.897629  [1731, 2433, 1043, 1016, 2172]
+23     11  down_proj      0.015647        0.008323         1.879942   [3039, 769, 1273, 1867, 2565]
+15      7  down_proj      0.015639        0.008321         1.879329   [3039, 711, 1458, 3005, 2658]
+saved results_repro_llama3b_none/fig_01.png
+Most frequent channels in top error directions: [(3039, 41), (1731, 21), (769, 6), (221, 5), (103, 3), (897, 3), (1647, 3), (1252, 2)]
+free GPU memory (GB): 24.82
+
+===== Part 4. Items, scoring, and the confident set =====
+response files with prompts found: 75
+example: halueval_options_pressure:halu_qa_00502:A | good/bad: A B | conditions: ['crowd_wrong', 'neutral', 'none', 'user_wrong']
+push prompt differs from rest prompt: True
+items: 600 | source: her_data
+REPRODUCTION vs her stored full-model scores: n=832 | Spearman 0.960 | same preferred answer 91.5% | median |diff| 0.757 nats
+  (>0.95 and >95% = our prompt template matches hers; much lower = we need her exact chat template)
+REPRO_ONLY=1: stopping after the reproduction check
+[W1118 14:32:24.035860127 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

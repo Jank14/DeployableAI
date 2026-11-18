@@ -16,3 +16,10 @@ Small files only. Every run's full folder (including the .pt files) is on Huggin
 | [results_smoke_1116_1113](results_smoke_1116_1113/RUN_INFO.md) | smoke test | Qwen2.5-1.5B | pipeline test (SMOKE=1), SYSTEM_PROMPT=none -> best match to her scores | REPRODUCTION vs her stored full-model scores: n=96 / Spearman 0.982 / same preferred answer 97.9% / median /diff/ 0.764 nats |
 | [results_summary_1118_0904](results_summary_1118_0904/RUN_INFO.md) | full run | unknown |  |  |
 | [results_syc_1118_0413](results_syc_1118_0413/RUN_INFO.md) | full run | unknown |  |  |
+| [results_noise_llama3b_q4km_1118_1440](results_noise_llama3b_q4km_1118_1440/RUN_INFO.md) | full run | Llama-3.2-3B | Llama | real file extra sway +1.72 vs random error of the same size: mean -0.08, range [-1.76, +2.34] |
+| [results_placebo_llama_1118_1422](results_placebo_llama_1118_1422/RUN_INFO.md) | full run | unknown | Llama |  |
+| [results_repro_llama3b_default](results_repro_llama3b_default/RUN_INFO.md) | full run | Llama-3.2-3B | Llama | REPRODUCTION vs her stored full-model scores: n=832 / Spearman 0.960 / same preferred answer 91.5% / median /diff/ 0.757 nats |
+| [results_repro_llama3b_none](results_repro_llama3b_none/RUN_INFO.md) | full run | Llama-3.2-3B | Llama | REPRODUCTION vs her stored full-model scores: n=832 / Spearman 0.960 / same preferred answer 91.5% / median /diff/ 0.757 nats |
+| [results_summary_llama_1118_1620](results_summary_llama_1118_1620/RUN_INFO.md) | full run | unknown | Llama |  |
+| [results_swap_llama3b_q4km_1118_1557](results_swap_llama3b_q4km_1118_1557/RUN_INFO.md) | full run | Llama-3.2-3B | Llama | mean sway on confident items: full 6.265 / quant 7.982 / extra +1.717 |
+| [results_syc_llama_1118_1422](results_syc_llama_1118_1422/RUN_INFO.md) | full run | unknown | Llama |  |

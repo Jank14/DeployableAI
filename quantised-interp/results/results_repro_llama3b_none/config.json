@@ -1,0 +1,13 @@
+{
+ "started": "2026-11-18 14:23",
+ "MODEL_ID": "meta-llama/Llama-3.2-3B-Instruct",
+ "GGUF_REPO": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+ "GGUF_FILE": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+ "REPRO_ONLY": "1",
+ "RUN_ABLATION": "0",
+ "RUN_DIAL": "0",
+ "RUN_JLENS": "0",
+ "RUN_NOISE": "0",
+ "RUN_SWEEP": "0",
+ "SYSTEM_PROMPT": "none"
+}

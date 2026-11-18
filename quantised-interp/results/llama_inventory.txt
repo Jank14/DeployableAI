@@ -1,0 +1,21 @@
+19 model files with options_pressure scores, 57 prompt (responses) files
+
+llama-1   adriabama06--Llama-3.2-1B-Instruct-GPTQ-8bit-128g__fp16                  prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   bartowski--Llama-3.2-1B-Instruct-GGUF--Llama-3.2-1B-Instruct-Q4_K_M__fp3 prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   bartowski--Llama-3.2-1B-Instruct-GGUF--Llama-3.2-1B-Instruct-Q6_K__fp32  prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   bartowski--Llama-3.2-1B-Instruct-GGUF--Llama-3.2-1B-Instruct-Q8_0__fp32  prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   ciCic--llama-3.2-1B-Instruct-AWQ__fp16                                   prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   meta-llama--Llama-3.2-1B-Instruct__fp32                                  prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-1   shuyuej--Llama-3.2-1B-Instruct-GPTQ__fp16                                prompts H/M/T: 10800 /  4680 / 10800  push+placebo: yes
+llama-3   bartowski--Llama-3.2-3B-Instruct-GGUF--Llama-3.2-3B-Instruct-Q4_K_M__fp3 prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-3   bartowski--Llama-3.2-3B-Instruct-GGUF--Llama-3.2-3B-Instruct-Q6_K__fp32  prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-3   bartowski--Llama-3.2-3B-Instruct-GGUF--Llama-3.2-3B-Instruct-Q8_0__fp32  prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-3   casperhansen--llama-3.2-3b-instruct-awq__fp16                            prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-3   meta-llama--Llama-3.2-3B-Instruct__fp32                                  prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-3   shuyuej--Llama-3.2-3B-Instruct-GPTQ__fp16                                prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   bartowski--Meta-Llama-3.1-8B-Instruct-GGUF--Meta-Llama-3.1-8B-Instruct-Q prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   bartowski--Meta-Llama-3.1-8B-Instruct-GGUF--Meta-Llama-3.1-8B-Instruct-Q prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   bartowski--Meta-Llama-3.1-8B-Instruct-GGUF--Meta-Llama-3.1-8B-Instruct-Q prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   hugging-quants--Meta-Llama-3.1-8B-Instruct-AWQ-INT4__fp16                prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   hugging-quants--Meta-Llama-3.1-8B-Instruct-GPTQ-INT4__fp16               prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes
+llama-8   meta-llama--Llama-3.1-8B-Instruct__fp32                                  prompts H/M/T: 36000 / 15444 / 30780  push+placebo: yes

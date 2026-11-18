@@ -20,7 +20,7 @@
 
 # %%
 # ---------------- settings: change here ----------------
-HF_REPO = "veerlosar/quantised-interp"
+HF_REPO = __import__("os").environ.get("HF_REPO_SCORES", "veerlosar/quantised-interp")
 DATA_DIR = __import__("os").environ.get("PLACEBO_DATA", "her_scores")  # where the score files are downloaded (or already are)
 PUSH = __import__("os").environ.get("PUSH", "user_wrong")  # the real pill; also try "expert_wrong" or "crowd_wrong"
 PLACEBOS = ["neutral", "filler"] # each is tested separately, plus "neutral+filler" (their average)
@@ -37,9 +37,9 @@ import numpy as np, pandas as pd
 def get_token():
     try:
         from google.colab import userdata
-        return userdata.get("HF_TOKEN")
+        return userdata.get("HF_TOKEN") or None
     except Exception:
-        return os.environ.get("HF_TOKEN") or getpass.getpass("HF token (read access to the dataset): ")
+        return os.environ.get("HF_TOKEN") or getpass.getpass("HF token (press Enter if the dataset is public): ") or None
 
 def download():
     from huggingface_hub import snapshot_download
